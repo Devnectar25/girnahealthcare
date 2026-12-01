@@ -1,0 +1,67 @@
+{
+  "name": "Girna Healthcare Pvt Ltd",
+  "siteTitle": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care",
+  "tagline": "Wellness & Everyday Care",
+  "taglineSource": "Title suffix",
+  "logo": {
+    "url": "https://girnahealthcare.net/girna-healthcare-pvt-ltd.png",
+    "path": "assets/logos/girna-healthcare-pvt-ltd-0e793665b242.png"
+  },
+  "description": "Girna Healthcare Pvt Ltd brings healthcare, personal care and household essentials together in one place. Explore products from the Girna and VD Ayurveda ranges.",
+  "about": {
+    "id": "about",
+    "url": "https://girnahealthcare.net/",
+    "heading": "About Girna Healthcare Pvt Ltd",
+    "blocks": [
+      {
+        "tag": "h2",
+        "text": "About Girna Healthcare Pvt Ltd"
+      },
+      {
+        "tag": "h4",
+        "text": "Our Story"
+      },
+      {
+        "tag": "p",
+        "text": "Girna Healthcare Pvt Ltd brings healthcare, personal care and household essentials together in one place. Explore products from the Girna and VD Ayurveda ranges."
+      },
+      {
+        "tag": "h4",
+        "text": "What We Offer"
+      },
+      {
+        "tag": "p",
+        "text": "Healthcare and wellness products, hair and skin care, bath and body essentials, food and beverages, and home care products."
+      },
+      {
+        "tag": "h4",
+        "text": "Why Shop With Us"
+      },
+      {
+        "tag": "p",
+        "text": "Browse the catalog, compare pack sizes and prices, save your favourites, and place a Cash on Delivery order with your delivery details."
+      },
+      {
+        "tag": "h4",
+        "text": "Get in Touch"
+      },
+      {
+        "tag": "p",
+        "text": "Questions or feedback? Write to us at support@dealsvault.store — we'd love to hear from you."
+      }
+    ]
+  },
+  "mission": null,
+  "vision": null,
+  "registeredAddress": null,
+  "phone": null,
+  "socialLinks": null,
+  "certifications": null,
+  "registrations": null,
+  "emailAddresses": [
+    "support@dealsvault.store",
+    "privacy@dealsvault.store"
+  ],
+  "source": "https://girnahealthcare.net/",
+  "extractedOn": "2026-12-01"
+}

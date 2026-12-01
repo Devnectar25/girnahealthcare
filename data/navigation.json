@@ -1,0 +1,324 @@
+{
+  "source": "https://girnahealthcare.net/",
+  "views": [
+    {
+      "id": "home",
+      "heading": "Shop by Category",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "category",
+      "heading": null,
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "orders",
+      "heading": "My Orders",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "profile",
+      "heading": "Account",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "addresses",
+      "heading": "My Addresses",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "reviews",
+      "heading": "My Reviews",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "wishlist",
+      "heading": "My Wishlist",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "offers",
+      "heading": "Coupons & Offers",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "settings",
+      "heading": "Settings",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "privacy",
+      "heading": "Privacy Policy",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "about",
+      "heading": "About Girna Healthcare Pvt Ltd",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    }
+  ],
+  "header": [
+    {
+      "label": "Menu",
+      "id": "openDrawer",
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Girna Healthcare Pvt Ltd home",
+      "id": null,
+      "view": null,
+      "action": null,
+      "href": "https://girnahealthcare.net/"
+    },
+    {
+      "label": "Wishlist",
+      "id": null,
+      "view": "wishlist",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Cart",
+      "id": "openCart",
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Browsing as guest · Sign in",
+      "id": "customerAccount",
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Sign out",
+      "id": "customerSignOut",
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Search products, wellness & personal care...",
+      "id": "searchInput",
+      "view": null,
+      "action": null,
+      "href": null
+    }
+  ],
+  "drawer": [
+    {
+      "label": "Home",
+      "id": null,
+      "view": "home",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Categories",
+      "id": null,
+      "view": "category",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Orders",
+      "id": null,
+      "view": "orders",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Profile",
+      "id": null,
+      "view": "profile",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Wishlist",
+      "id": null,
+      "view": "wishlist",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Offers",
+      "id": null,
+      "view": "offers",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Settings",
+      "id": null,
+      "view": "settings",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Logout",
+      "id": "drawerLogout",
+      "view": null,
+      "action": null,
+      "href": null
+    }
+  ],
+  "bottomNavigation": [
+    {
+      "label": "Home",
+      "id": null,
+      "view": "home",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Categories",
+      "id": null,
+      "view": "category",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Orders",
+      "id": null,
+      "view": "orders",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Profile",
+      "id": null,
+      "view": "profile",
+      "action": null,
+      "href": null
+    }
+  ],
+  "drawerFooter": "Girna Healthcare Pvt Ltd © 2026 · Made with love",
+  "footer": null,
+  "profile": [
+    {
+      "label": "My Wishlist Items you saved for later ›",
+      "id": null,
+      "view": "wishlist",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "My Reviews Ratings & reviews you've written ›",
+      "id": null,
+      "view": "reviews",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "My Addresses Manage delivery addresses ›",
+      "id": null,
+      "view": "addresses",
+      "action": null,
+      "href": null
+    }
+  ],
+  "settings": [
+    {
+      "label": "🔒 Privacy Policy How we protect your data ›",
+      "id": null,
+      "view": "privacy",
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "ℹ About Girna Healthcare Pvt Ltd Version 1.0.0 ›",
+      "id": null,
+      "view": "about",
+      "action": null,
+      "href": null
+    }
+  ],
+  "authentication": [
+    {
+      "label": "← Continue shopping",
+      "id": "continueShopping",
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Login",
+      "id": null,
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Register",
+      "id": null,
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": null,
+      "id": "loginIdentity",
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": null,
+      "id": "loginPassword",
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Login",
+      "id": null,
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Full name",
+      "id": null,
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "+91 mobile or email",
+      "id": null,
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Create password",
+      "id": null,
+      "view": null,
+      "action": null,
+      "href": null
+    },
+    {
+      "label": "Create Account",
+      "id": null,
+      "view": null,
+      "action": null,
+      "href": null
+    }
+  ],
+  "desktopMobile": "Shared header, drawer and bottom navigation. CSS changes dimensions and grid columns at breakpoints."
+}

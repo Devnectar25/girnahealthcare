@@ -1,0 +1,64 @@
+{
+  "source": [
+    "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap",
+    "https://girnahealthcare.net/template.css?v=20261020-admin4",
+    "https://girnahealthcare.net/store.js?v=20261020-admin4"
+  ],
+  "features": [
+    {
+      "feature": "Product search",
+      "access": "Public",
+      "evidence": "Focus opens Categories. Input uses client-side product filtering."
+    },
+    {
+      "feature": "Category filters and product listings",
+      "access": "Public",
+      "evidence": "Category, maximum price, pack/weight and color filters. Sort by popularity, price or newest. Stock is shown on cards. Full public products array is loaded in one request."
+    },
+    {
+      "feature": "Product details and stock",
+      "access": "Public",
+      "evidence": "Product modal renders data from the public feed. No standalone detail URL was discovered."
+    },
+    {
+      "feature": "Wishlist",
+      "access": "Guest session and member account",
+      "evidence": "Guests can save products in memory. Persistent account storage requires sign-in."
+    },
+    {
+      "feature": "Bag and quantity selection",
+      "access": "Public guest session",
+      "evidence": "Cart dialog and guest session storage are implemented. Stock gates add-to-cart."
+    },
+    {
+      "feature": "Sign in and registration",
+      "access": "Public entry",
+      "evidence": "Forms present. Submission was outside audit scope."
+    },
+    {
+      "feature": "Checkout",
+      "access": "Account dependent",
+      "evidence": "Delivery, payment and final order code present. No actions submitted."
+    },
+    {
+      "feature": "Orders, addresses, reviews and profile",
+      "access": "Account dependent",
+      "evidence": "Guest-facing entry controls are available in navigation. Private views and data were excluded."
+    },
+    {
+      "feature": "Promotions",
+      "access": "Public",
+      "evidence": "Carousel, Everyday Value and Coupons & Offers copy present. Offer eligibility and expiry are unverified."
+    },
+    {
+      "feature": "About and Privacy",
+      "access": "Public copy, account-gated navigation",
+      "evidence": "Both views are delivered in the public HTML. Their visible links are in Settings, which prompts guests to sign in."
+    }
+  ],
+  "navigationModel": "Single document, internal sections and dialogs",
+  "publicReadOnlyEndpoints": [
+    "https://girnahealthcare.net/api/products",
+    "https://girnahealthcare.net/api/catalog"
+  ]
+}

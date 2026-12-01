@@ -1,0 +1,154 @@
+{
+  "privacy": {
+    "id": "privacy",
+    "url": "https://girnahealthcare.net/",
+    "heading": "Privacy Policy",
+    "blocks": [
+      {
+        "tag": "h2",
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "p",
+        "text": "Last updated: 1 August 2026"
+      },
+      {
+        "tag": "h4",
+        "text": "1. Information We Collect"
+      },
+      {
+        "tag": "p",
+        "text": "When you create an account or place an order on Girna Healthcare Pvt Ltd, we collect details such as your name, phone number, email address, delivery address, and order history. We also collect basic device and usage information (like app interactions and browsing patterns) to improve your shopping experience."
+      },
+      {
+        "tag": "h4",
+        "text": "2. How We Use Your Information"
+      },
+      {
+        "tag": "p",
+        "text": "We use your information to process orders, arrange delivery, send order updates, provide customer support, and recommend products, collections, and festival offers we think you'll like. We do not sell your personal data to third parties."
+      },
+      {
+        "tag": "h4",
+        "text": "3. Payment & Order Data"
+      },
+      {
+        "tag": "p",
+        "text": "QR transfers are manually verified using your uploaded payment screenshot. Never share your UPI PIN or card credentials."
+      },
+      {
+        "tag": "h4",
+        "text": "4. Cookies & Similar Technologies"
+      },
+      {
+        "tag": "p",
+        "text": "We use cookies and similar technologies to keep you signed in, remember your cart and wishlist, and understand which categories and offers are most useful to shoppers like you."
+      },
+      {
+        "tag": "h4",
+        "text": "5. Data Sharing"
+      },
+      {
+        "tag": "p",
+        "text": "We share order details only with logistics and delivery partners as needed to fulfil your purchase, and with service providers who help us run the platform, under strict confidentiality obligations."
+      },
+      {
+        "tag": "h4",
+        "text": "6. Data Security"
+      },
+      {
+        "tag": "p",
+        "text": "We apply industry-standard safeguards, including encryption in transit, to protect your information from unauthorized access, alteration, or disclosure."
+      },
+      {
+        "tag": "h4",
+        "text": "7. Your Rights"
+      },
+      {
+        "tag": "p",
+        "text": "You can access, update, or request deletion of your personal information at any time from your profile, or by writing to us using the contact details below."
+      },
+      {
+        "tag": "h4",
+        "text": "8. Contact Us"
+      },
+      {
+        "tag": "p",
+        "text": "For any privacy-related questions, reach us at privacy@dealsvault.store."
+      }
+    ]
+  },
+  "terms": null,
+  "shipping": null,
+  "returnsAndRefunds": null,
+  "cancellation": null,
+  "faqs": null,
+  "contact": {
+    "emails": [
+      {
+        "address": "support@dealsvault.store",
+        "role": "Support",
+        "verification": "Published in storefront copy; mailbox and domain affiliation unverified"
+      },
+      {
+        "address": "privacy@dealsvault.store",
+        "role": "Privacy",
+        "verification": "Published in storefront copy; mailbox and domain affiliation unverified"
+      }
+    ],
+    "phone": null,
+    "officeAddress": null,
+    "contactPageUrl": null,
+    "socialLinks": null,
+    "source": "https://girnahealthcare.net/"
+  },
+  "relatedInterfaceCopy": [
+    {
+      "id": "cancelModal",
+      "text": "✕ Cancel Order Help us understand why you're cancelling Keep Order Confirm Cancellation"
+    },
+    {
+      "id": "returnModal",
+      "text": "✕ Return Order Tell us what went wrong Upload Photo Proof * Please attach at least one photo of the product/issue so we can process your return faster. 📷 Choose Photos Cancel Submit Return Request"
+    },
+    {
+      "id": "exchangeModal",
+      "text": "✕ Exchange Order Select New Pack Upload Photo Proof (optional) 📷 Choose Photos Cancel Submit Exchange Request"
+    }
+  ],
+  "offers": {
+    "id": "offers",
+    "url": "https://girnahealthcare.net/",
+    "heading": "Coupons & Offers",
+    "blocks": [
+      {
+        "tag": "h2",
+        "text": "Coupons & Offers"
+      },
+      {
+        "tag": "h4",
+        "text": "Wellness essentials"
+      },
+      {
+        "tag": "p",
+        "text": "Browse healthcare products and current prices."
+      },
+      {
+        "tag": "h4",
+        "text": "Your everyday care routine"
+      },
+      {
+        "tag": "p",
+        "text": "Explore hair, skin and body care."
+      },
+      {
+        "tag": "h4",
+        "text": "Household essentials"
+      },
+      {
+        "tag": "p",
+        "text": "Discover our home cleaning range."
+      }
+    ]
+  }
+}

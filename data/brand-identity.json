@@ -1,0 +1,108 @@
+{
+  "primary": "#174D36",
+  "secondary": [
+    "#103B29",
+    "#377A4C",
+    "#3E7937"
+  ],
+  "accent": "#65A943",
+  "background": "#F8FCF7",
+  "light": {
+    "pink-50": "#EAF5E8",
+    "pink-100": "#DCEED6",
+    "pink-200": "#B5D69F",
+    "pink-300": "#65A943",
+    "pink-400": "#3E7937",
+    "pink-500": "#174D36",
+    "maroon": "#174D36",
+    "maroon-dark": "#103B29",
+    "maroon-light": "#377A4C",
+    "ink": "#28372E",
+    "muted": "#6C7E70",
+    "line": "#DCE8DA",
+    "bg": "#F8FCF7",
+    "white": "#fff",
+    "gold": "#65A943",
+    "success": "#2E8F5E",
+    "danger": "#D64545",
+    "shadow-sm": "0 2px 8px rgba(23,77,54,.06)",
+    "shadow-md": "0 8px 24px rgba(23,77,54,.10)",
+    "shadow-lg": "0 16px 40px rgba(23,77,54,.16)",
+    "grad-pink": "linear-gradient(135deg,#65A943 0%,#3E7937 50%,#174D36 100%)",
+    "grad-soft": "linear-gradient(135deg,#DCEED6 0%,#EAF5E8 100%)"
+  },
+  "dark": {
+    "pink-50": "#162A1D",
+    "pink-100": "#203C29",
+    "pink-200": "#345C3A",
+    "pink-300": "#477A45",
+    "pink-400": "#65A943",
+    "pink-500": "#87C66B",
+    "maroon": "#87C66B",
+    "maroon-dark": "#65A943",
+    "maroon-light": "#A4D98A",
+    "ink": "#ECF5E9",
+    "muted": "#AEC2AB",
+    "line": "#304733",
+    "bg": "#101C14",
+    "white": "#192B1F",
+    "gold": "#9BD37D",
+    "success": "#4CAF7D",
+    "danger": "#E8695F",
+    "shadow-sm": "0 2px 8px rgba(0,0,0,.35)",
+    "shadow-md": "0 8px 24px rgba(0,0,0,.45)",
+    "shadow-lg": "0 16px 40px rgba(0,0,0,.55)",
+    "grad-pink": "linear-gradient(135deg,#477A45 0%,#65A943 50%,#87C66B 100%)",
+    "grad-soft": "linear-gradient(135deg,#203C29 0%,#162A1D 100%)"
+  },
+  "typography": {
+    "interface": "Poppins, system-ui, sans-serif",
+    "display": "Playfair Display, Georgia, serif"
+  },
+  "logo": {
+    "url": "https://girnahealthcare.net/girna-healthcare-pvt-ltd.png",
+    "path": "assets/logos/girna-healthcare-pvt-ltd-0e793665b242.png"
+  },
+  "logoVariations": [
+    {
+      "alt": "Girna Healthcare Pvt Ltd logo",
+      "class": "company-logo"
+    },
+    {
+      "alt": "Girna Healthcare Pvt Ltd"
+    },
+    {
+      "alt": "Girna Healthcare Pvt Ltd",
+      "class": "auth-wide-logo"
+    }
+  ],
+  "breakpoints": [
+    "(min-width:640px)",
+    "(min-width:900px)",
+    "(min-width:1200px)",
+    "(min-width:1440px)",
+    "(max-width:360px)"
+  ],
+  "componentRules": [
+    ".header{",
+    ".carousel{",
+    ".grid{",
+    ".card{",
+    ".card-img{",
+    ".card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}",
+    ".card-body{padding:10px 10px 12px}",
+    ".card-title{",
+    ".btn-primary{background:var(--grad-pink);color:#fff;box-shadow:0 6px 16px rgba(232,90,130,.35)}",
+    ".btn-outline{background:var(--white);color:var(--maroon);border:1.5px solid var(--maroon)}",
+    ".grid{grid-template-columns:repeat(3,1fr)}",
+    ".grid{grid-template-columns:repeat(4,1fr)}",
+    ".grid{grid-template-columns:repeat(5,1fr)}",
+    ".grid{grid-template-columns:repeat(6,1fr)}"
+  ],
+  "layout": "Fluid app shell capped at 1600px. Responsive CSS and fixed bottom navigation.",
+  "source": [
+    "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap",
+    "https://girnahealthcare.net/template.css?v=20261020-admin4",
+    "https://girnahealthcare.net/store.js?v=20261020-admin4"
+  ]
+}

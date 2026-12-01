@@ -1,0 +1,205 @@
+{
+  "method": "Chrome replay of verified public snapshots. No upstream browser requests. Account handled by a local 401 guest fixture.",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "inventory": {
+        "width": 1440,
+        "documentWidth": 1440,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 187.390625
+        },
+        "bottomNavigation": {
+          "x": 0,
+          "y": 824,
+          "width": 1440,
+          "height": 76
+        },
+        "hero": {
+          "x": 16,
+          "y": 211,
+          "width": 1408,
+          "height": 469.328125
+        },
+        "gridColumns": "224.656px 224.672px 224.672px 224.656px 224.672px 224.672px",
+        "searchHasExplicitLabel": false,
+        "firstCardTabIndex": -1,
+        "firstCategoryTabIndex": -1,
+        "hiddenCollection": true,
+        "countdownHidden": true,
+        "categories": [
+          "Personal Care",
+          "Home Care",
+          "Food & Beverages",
+          "Healthcare",
+          "AAYURVEDA"
+        ],
+        "sections": {
+          "trendingGrid": [
+            3,
+            5,
+            10,
+            13,
+            23,
+            53
+          ],
+          "featuredGrid": [
+            23,
+            13,
+            3,
+            5,
+            110,
+            10,
+            109,
+            108,
+            53,
+            70,
+            75,
+            60,
+            63
+          ],
+          "recommendGrid": [
+            60,
+            63,
+            70,
+            75,
+            108,
+            109
+          ]
+        }
+      },
+      "searchHits": [
+        "GIRNA KARPOORA SHUDDHI"
+      ],
+      "detail": {
+        "name": "GIRNA KARPOORA SHUDDHI",
+        "stock": "Out of stock",
+        "images": 3,
+        "role": null,
+        "ariaModal": null
+      },
+      "noResultsState": true,
+      "healthcareProducts": 61,
+      "guestWishlist": true,
+      "emptyCart": true,
+      "guestQuantityControl": true,
+      "checkoutSignInGate": true,
+      "ordersSignInGate": true,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "requests": [
+        {
+          "target": "https://girnahealthcare.net/api/account",
+          "action": "Local guest 401"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "inventory": {
+        "width": 390,
+        "documentWidth": 390,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 187.390625
+        },
+        "bottomNavigation": {
+          "x": 0,
+          "y": 768,
+          "width": 390,
+          "height": 76
+        },
+        "hero": {
+          "x": 16,
+          "y": 203,
+          "width": 358,
+          "height": 119.328125
+        },
+        "gridColumns": "173px 173px",
+        "searchHasExplicitLabel": false,
+        "firstCardTabIndex": -1,
+        "firstCategoryTabIndex": -1,
+        "hiddenCollection": true,
+        "countdownHidden": true,
+        "categories": [
+          "Personal Care",
+          "Home Care",
+          "Food & Beverages",
+          "Healthcare",
+          "AAYURVEDA"
+        ],
+        "sections": {
+          "trendingGrid": [
+            3,
+            5,
+            10,
+            13,
+            23,
+            53
+          ],
+          "featuredGrid": [
+            23,
+            13,
+            3,
+            5,
+            110,
+            10,
+            109,
+            108,
+            53,
+            70,
+            75,
+            60,
+            63
+          ],
+          "recommendGrid": [
+            60,
+            63,
+            70,
+            75,
+            108,
+            109
+          ]
+        }
+      },
+      "searchHits": [
+        "GIRNA KARPOORA SHUDDHI"
+      ],
+      "detail": {
+        "name": "GIRNA KARPOORA SHUDDHI",
+        "stock": "Out of stock",
+        "images": 3,
+        "role": null,
+        "ariaModal": null
+      },
+      "noResultsState": true,
+      "healthcareProducts": 61,
+      "guestWishlist": true,
+      "emptyCart": true,
+      "guestQuantityControl": true,
+      "checkoutSignInGate": true,
+      "ordersSignInGate": true,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "requests": [
+        {
+          "target": "https://girnahealthcare.net/api/account",
+          "action": "Local guest 401"
+        }
+      ]
+    }
+  ]
+}

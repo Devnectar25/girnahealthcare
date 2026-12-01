@@ -1,0 +1,6 @@
+﻿# Prototype visual refinement
+
+- [Transparent logo](../assets/logos/girna-healthcare-pvt-ltd-logo-transparent.png) was extracted from the original 2107 × 746 PNG. A generative extraction trial was checked and set aside because the rendering changed the fine tagline. The shipped version removes the near-white matte from the original and retains the source dimensions.
+- [AAYURVEDA category artwork](../assets/categories/ayurveda-decorative-ai.png) is AI-generated decorative imagery. It does not depict an original Girna product. The built-in image tool used a square, photorealistic pastel-sage studio scene with a wooden mortar and pestle, tulsi and medicinal herbs, turmeric roots, and an unmarked amber bottle, with no text, watermark, logo, or fabricated packaging.
+- Everyday Value uses the three recovered original category photographs for [Healthcare](../assets/categories/healthcare-df00021e940f.png), [Personal Care](../assets/categories/personal-care-5422e4018aa0.png), and [Home Care](../assets/categories/home-care-9e9c92369be1.png). The standalone page shares the existing embedded photo bytes between the two sections.
+- The header, About section, and footer were refined in the standalone file. Navigation and the 108-product catalogue remain available offline.

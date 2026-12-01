@@ -1,0 +1,24 @@
+﻿# UI and UX audit
+
+Source inspection and guest Chrome replay covered desktop at 1440 × 900 and mobile at 390 × 844. The replay used original public assets and a locally simulated guest response for the account check. The reported dimensions describe this browser configuration. Performance findings come from payload size and implementation. [Browser evidence](../original-source/snapshots/browser-replay.json)
+
+| Priority | Area | Finding and recommendation |
+| --- | --- | --- |
+| High | Keyboard access | Product cards and category circles are click-driven divs with default tab index −1. The product detail dialog has no dialog role or `aria-modal`. Give card and category actions semantic controls, keep the wishlist button independently reachable, and manage dialog focus and Escape behavior. |
+| High | Business information | Settings is gated for guests, while its links lead to public About and Privacy copy. Support and privacy addresses use a different domain from the storefront. Provide a guest-accessible footer and verify support ownership and policy content with Girna before launch. |
+| High | Page startup | Public catalogue rendering waits for the account check. The source accepts a guest failure by matching `(401)` in the generated error string. The replay showed that a 401 with a custom error message stops catalogue rendering. Separate public rendering from account hydration and use structured status handling. |
+| High | Product details and sharing | A single modal covers all product details and offers no product-specific URL. Search and navigation operate within the same document. Add meaningful link targets for product and category sharing and browser navigation. |
+| Medium | Desktop and mobile layout | The header measured about 187 px at both sizes. Bottom navigation occupied 76 px. The desktop hero measured about 469 px high, while the mobile hero measured 119 px. No horizontal page overflow was observed at either size. Reduce repeated chrome where it crowds shopping content and tailor desktop navigation to the wider screen. |
+| Medium | Search and category discovery | Focusing search moves the user to Categories. Results are filtered within the current category and other selections, which can hide otherwise matching products. Give search a persistent accessible label, show active constraints, and make it easy to search the whole catalogue. |
+| Medium | Cards and typography | The grid used six desktop columns and two mobile columns. Image containers use `object-fit: cover`, which can crop packaging. Product names can have different line lengths, and the cards always render a rating row even though every item has zero reviews. Reserve consistent title space, retain legible packaging, and label unrated items clearly. |
+| Medium | Visual hierarchy | Two adjacent slides reuse the same title. Slide 2 includes a printed leading “2.” and slides 1 and 3 bake the CTA into the image. The desktop hero takes substantial space above the catalogue. Use legible text and action controls in the document so they scale with the viewport. |
+| Medium | Shopping clarity | The app labels available items as 1 unit and prevents additional quantity. The About copy mentions Cash on Delivery, while checkout code also exposes QR payment. Confirm whether the feed intends a unit count or an availability flag, and align payment guidance across customer-facing copy. |
+| Medium | Performance | Three original hero PNGs total 5,742,246 bytes. The public feed returns all catalogue rows on startup. Card images use browser lazy loading. Preserve original files and plan delivery variants, responsive image sources, and lazy loading for later carousel slides. Measure impact on a real mobile connection before setting performance targets. |
+| Low | Visual consistency | The live theme uses forest green `#174D36`, accent `#65A943`, and an off-white green background `#F8FCF7`. The primary button still declares a pink-tinted shadow. Poppins and Playfair Display are both used. Consolidate component tokens and align treatment across cards, controls and themes. |
+
+## Capture effects
+
+- The supplied HTML captures the carousel at an existing transform and includes populated product grids. The raw live HTML starts before both initialization steps, so gaps seen in a static file can come from uninitialized app state.
+- The page has a nested scrolling area and fixed navigation. A full-page screenshot can include unusual blank areas or reposition fixed elements depending on the capture method. The replay measured the normal viewport and confirmed the header, carousel, and bottom bar sizes above. No general full-page whitespace defect was established.
+- Featured Collections and the Everyday Value timer are hidden in the rendered storefront. Their recovered copies and assets are available in the inventory.
+

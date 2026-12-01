@@ -1,0 +1,63 @@
+[
+  {
+    "position": 1,
+    "heading": "Care, Rooted in Nature",
+    "description": "Explore our healthcare and wellness range",
+    "altText": "Care, Rooted in Nature — Explore our healthcare and wellness range",
+    "action": "Shop healthcare — Care, Rooted in Nature",
+    "category": "Healthcare",
+    "artworkText": {
+      "heading": "Care, Rooted in Nature",
+      "description": "Explore our healthcare & wellness range.",
+      "cta": "Shop Now",
+      "callouts": [
+        "Natural Ingredients",
+        "Trusted Wellness",
+        "Better Everyday",
+        "Care for All"
+      ]
+    },
+    "imageUrl": "https://girnahealthcare.net/slider/image1-pvt-ltd.png",
+    "source": "https://girnahealthcare.net/",
+    "imagePath": "assets/banners/care-rooted-in-nature-aeefe8a48fe2.png"
+  },
+  {
+    "position": 2,
+    "heading": "Your Daily Care Ritual",
+    "description": "Hair, skin and body essentials",
+    "altText": "Your Daily Care Ritual — Hair, skin and body essentials",
+    "action": "Shop personal care — Your Daily Care Ritual",
+    "category": "Personal Care",
+    "artworkText": {
+      "heading": "2. Your Daily Care Ritual",
+      "description": "Hair, skin & body essentials.",
+      "cta": null,
+      "callouts": []
+    },
+    "imageUrl": "https://girnahealthcare.net/slider/image2.png",
+    "source": "https://girnahealthcare.net/",
+    "imagePath": "assets/banners/your-daily-care-ritual-f2bcccb77bcc.png"
+  },
+  {
+    "position": 3,
+    "heading": "Your Daily Care Ritual",
+    "description": "Personal care for everyday wellness",
+    "altText": "Your Daily Care Ritual — Personal care for everyday wellness",
+    "action": "Explore personal care — Your Daily Care Ritual",
+    "category": "Personal Care",
+    "artworkText": {
+      "heading": "Your Daily Care Ritual",
+      "description": "Hair, skin & body essentials.",
+      "cta": "Shop Now",
+      "callouts": [
+        "Gentle Care",
+        "Nourishes Naturally",
+        "Healthy Glow",
+        "For Everyday Wellness"
+      ]
+    },
+    "imageUrl": "https://girnahealthcare.net/slider/image3-pvt-ltd.png",
+    "source": "https://girnahealthcare.net/",
+    "imagePath": "assets/banners/your-daily-care-ritual-747d09892811.png"
+  }
+]

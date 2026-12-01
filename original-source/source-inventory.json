@@ -1,0 +1,2195 @@
+{
+  "extractedOn": "2026-12-01",
+  "archiveCaptureHeader": "Mon, 30 Nov 2026 18:59:55 GMT",
+  "originalFiles": [
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care.htm",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care.htm",
+      "bytes": 100319,
+      "sha256": "ede51a5d37ed2089c8c2471be07f614a608a558ffb2b80fa06be5cfab1a460f5"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care.mhtml",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care.mhtml",
+      "bytes": 17116738,
+      "sha256": "6782cbb35b0a942e928a0da700a86dcf43b93b990113fd72db92b7749ec898db"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\01a61a5b9ed74fbca32360b9f3bff664.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\01a61a5b9ed74fbca32360b9f3bff664.jpg",
+      "bytes": 116709,
+      "sha256": "54550e4758b24ba2c85715b7988a8c0466fb27574d4efe1983e92fc224d79e11"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\115eb9c81d07491dbacc0c5bdf08d50b.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\115eb9c81d07491dbacc0c5bdf08d50b.jpg",
+      "bytes": 131383,
+      "sha256": "b64136eee74c2d0b7d837eb286ab88e1cde941dd4ab34c65317498a62494f927"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\1833a7a3fe7e4ec3a5e975176c71ed9f.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\1833a7a3fe7e4ec3a5e975176c71ed9f.jpg",
+      "bytes": 121934,
+      "sha256": "362900a78230e9d7c1ee9f51512973eadb862b35569bd0727d9a25c8aa0588d7"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\27f211efd40042dba112b92332c39427.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\27f211efd40042dba112b92332c39427.jpg",
+      "bytes": 153782,
+      "sha256": "ec83f02783d40ef8a8795be61b00e239591a9e93cfda81c1688b83e5c8d77498"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\293c0b62fbfa494589710591b9e24272.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\293c0b62fbfa494589710591b9e24272.jpg",
+      "bytes": 112766,
+      "sha256": "c4254d58485f3f790a630d73a22d8404e86784b465801f34e1597bc3dd1ce3f0"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\37fa3b6c1d2f488bbed3ac63119f6aba.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\37fa3b6c1d2f488bbed3ac63119f6aba.jpg",
+      "bytes": 99359,
+      "sha256": "1a6c0393666f43193815a9b73a31af1cf5ac58b4cda67c6098c9790b904e66ea"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\3c5ef3f892e34f539c294c2479494413.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\3c5ef3f892e34f539c294c2479494413.jpg",
+      "bytes": 94044,
+      "sha256": "8333091ef6a546dc84cd20a0b554f306bbde85cc6c7920b2dac9b22841269fc2"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\5857b983c74f4d9e993d63a154247b0b.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\5857b983c74f4d9e993d63a154247b0b.jpg",
+      "bytes": 121612,
+      "sha256": "e6a362b4aabc8755b302af8fa0c954aa7cfe3481a3be01c49457319c6b878843"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\5bb2ab439f324c9eb03ef7130c6ff7cc.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\5bb2ab439f324c9eb03ef7130c6ff7cc.jpg",
+      "bytes": 136309,
+      "sha256": "445bf6b48d0e385e0560d38a218a1232b1c61a1d9dea240fd071b72f8f88b2fe"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\5f4a858fd3654858838551bb8da9cc57.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\5f4a858fd3654858838551bb8da9cc57.jpg",
+      "bytes": 127161,
+      "sha256": "7f27ecf9bc393304909c20159d9fa6517979b5360b3293f94ad903ef9a8d6aca"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\6223aeab14e84371bfe3423116324642.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\6223aeab14e84371bfe3423116324642.jpg",
+      "bytes": 127161,
+      "sha256": "7f27ecf9bc393304909c20159d9fa6517979b5360b3293f94ad903ef9a8d6aca"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\70c6e277a2104f7e8b19c85da0591235.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\70c6e277a2104f7e8b19c85da0591235.jpg",
+      "bytes": 92273,
+      "sha256": "d18b0edb825c61c697124f22594043f476f7c0663d0de3a827bd8db30f99e779"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\84ab79f1bfdd4ca89c433aa0e9efd356.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\84ab79f1bfdd4ca89c433aa0e9efd356.jpg",
+      "bytes": 85680,
+      "sha256": "4e05c2834099e5b4ce224aef152d5f0e40d0f59c6b8e18279c2e01c329065682"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\8ea240e2171043b295e2c4d28b56a7ca.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\8ea240e2171043b295e2c4d28b56a7ca.jpg",
+      "bytes": 92729,
+      "sha256": "e7a6c4d998b8e6bb409c8e3d32bf539086a6f27cde923d313ac7198f7f60030d"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\8ea502f1accc4652b22598e5e72ecf70.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\8ea502f1accc4652b22598e5e72ecf70.jpg",
+      "bytes": 104511,
+      "sha256": "f92bcc7cbf1e8a20d1ce59837235cd074c07df2ad22a3906cf6c96480da9458b"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\a6e6f75695f74cf8ab699bb42b186dff.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\a6e6f75695f74cf8ab699bb42b186dff.jpg",
+      "bytes": 103271,
+      "sha256": "52b2f85ab1ef1fbb1867b7e36f3d24156d0409ffd110c159c4c8ea330007ee81"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\acd3ae293ae947a5b699f4f1a929f36b.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\acd3ae293ae947a5b699f4f1a929f36b.jpg",
+      "bytes": 118491,
+      "sha256": "a5afa1701f9b9f64ba83cadbd66f01e2469b181af8b90156f87495bdedd0ef38"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\b27a931994bb45c6934092b08d5279ea.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\b27a931994bb45c6934092b08d5279ea.jpg",
+      "bytes": 111753,
+      "sha256": "1d6984c9781e4a00ba3c774f2dfb5cecb317556f170423ee633c88b597718e64"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\b3b18987623e4eaaa231b1b51b1741c4.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\b3b18987623e4eaaa231b1b51b1741c4.jpg",
+      "bytes": 108380,
+      "sha256": "e8206a6b6862420a59a6a7be01ae3a55f3e35b5c2fb9413e48edab5896a1b6cc"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg",
+      "bytes": 95339,
+      "sha256": "409742bd3103179d5949178ddd1f75727b910e3bba13b5574e67f098490f59a3"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\care-0.svg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\care-0.svg",
+      "bytes": 1058,
+      "sha256": "3c2d5bff561c17a222e26d68ba8b5bb3b4e24be9bb3d0abffb60cb4e751ab3f5"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\care-1.svg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\care-1.svg",
+      "bytes": 1113,
+      "sha256": "73e709249e6e747c2fcc98a0711cc1a4ff3553525bcb6a0ed363b1357cd44c65"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\care-2.svg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\care-2.svg",
+      "bytes": 1030,
+      "sha256": "362c8c0af2960689864336d939e3c697586bb45e442750d159f67136f8b731aa"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\css2",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\css2",
+      "bytes": 10975,
+      "sha256": "37c7a3d776f227d954f13ee811384f50e48f9da1863ca54a70021e27f221e60c"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\dabf10dffb464c6ea0926511090b65d2.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\dabf10dffb464c6ea0926511090b65d2.jpg",
+      "bytes": 133480,
+      "sha256": "b3afb666ec8024a6f83bf3fe4d48d4e4fd3e5c46bb4a74ffecee087a20e3cfd0"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\e515a2a1e6844c1484a046900e2cd2d6.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\e515a2a1e6844c1484a046900e2cd2d6.jpg",
+      "bytes": 60124,
+      "sha256": "5bf8507ee5d86111a375d97a2453012d85cffdfc9909f0a9583875feb28b2456"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\f712b6019aa94fd2ba1c530d829360e0.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\f712b6019aa94fd2ba1c530d829360e0.jpg",
+      "bytes": 96135,
+      "sha256": "a878a6272d0730a53e834ecf852fdafb859c3c766d89d28bb574a806d663fbeb"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\ff912588807e47249ecae1b8fa111777.jpg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\ff912588807e47249ecae1b8fa111777.jpg",
+      "bytes": 126663,
+      "sha256": "826a1385f0ba4f945cc1f81bc7f3ed7d34701bd1bbe4f903d4e453cc3be20186"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\girna-healthcare-pvt-ltd.png",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\girna-healthcare-pvt-ltd.png",
+      "bytes": 449165,
+      "sha256": "0e793665b2426bd475522fc0a83a64cd9d749c73a518babbdf7d5a964f14f317"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\home-care.png",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\home-care.png",
+      "bytes": 1795347,
+      "sha256": "9e9c92369be13372a06eec086c045bdfdcdd99a86b260adedbeedb6a608204d8"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\image1-pvt-ltd.png",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\image1-pvt-ltd.png",
+      "bytes": 1904054,
+      "sha256": "aeefe8a48fe25e1c3a886699c826b33519d03d738c8db72579b321b53e3282a6"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\image2.png",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\image2.png",
+      "bytes": 1926445,
+      "sha256": "f2bcccb77bcc4e86a9e62e07e502ab9394c380a3b1ac805307ea143b780216e1"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\image3-pvt-ltd.png",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\image3-pvt-ltd.png",
+      "bytes": 1911747,
+      "sha256": "747d09892811db317af83fd81cee49943e10cade0ba711b5ae1d8a25912b802c"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\payment-qr.png",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\payment-qr.png",
+      "bytes": 245966,
+      "sha256": "62cf5eeb5209e17bd45d427ce6060f783147ec7b58633ad8ca9151c6b788c082"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\personal-care.png",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\personal-care.png",
+      "bytes": 1727248,
+      "sha256": "5422e4018aa0f2159e792f51f3b552a0496ed2bfddb272192bd3600b03c3dbc8"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\product-placeholder.svg",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\product-placeholder.svg",
+      "bytes": 578,
+      "sha256": "3d59bb64ec0db5c16e84378323e55ce9dffc8426160d7c82ca69bb3093bd9fd9"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\store.js.download",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\store.js.download",
+      "bytes": 62991,
+      "sha256": "2def5b38d8c9846eeac31f092e90105854896a622bb9761d489ae587a766388e"
+    },
+    {
+      "path": "Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\template.css",
+      "snapshot": "original-source\\snapshots\\provided\\Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files\\template.css",
+      "bytes": 38712,
+      "sha256": "9ed95f10a9a146a7ecf1fe922ad9644acc88d86976a9baf446b0b4db6defe525"
+    }
+  ],
+  "archiveParts": [
+    {
+      "location": "https://girnahealthcare.net/",
+      "mime": "text/html",
+      "bytes": 98095,
+      "sha256": "cea4c33b0abbc1c72186c2b090f10284966738a335e69fb5fea5a8c25dd00ab2",
+      "snapshot": "original-source/snapshots/archive-home.html"
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/a6e6f75695f74cf8ab699bb42b186dff.jpg",
+      "mime": "image/jpeg",
+      "bytes": 103271,
+      "sha256": "52b2f85ab1ef1fbb1867b7e36f3d24156d0409ffd110c159c4c8ea330007ee81",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/37fa3b6c1d2f488bbed3ac63119f6aba.jpg",
+      "mime": "image/jpeg",
+      "bytes": 99359,
+      "sha256": "1a6c0393666f43193815a9b73a31af1cf5ac58b4cda67c6098c9790b904e66ea",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/acd3ae293ae947a5b699f4f1a929f36b.jpg",
+      "mime": "image/jpeg",
+      "bytes": 118491,
+      "sha256": "a5afa1701f9b9f64ba83cadbd66f01e2469b181af8b90156f87495bdedd0ef38",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/b3b18987623e4eaaa231b1b51b1741c4.jpg",
+      "mime": "image/jpeg",
+      "bytes": 108380,
+      "sha256": "e8206a6b6862420a59a6a7be01ae3a55f3e35b5c2fb9413e48edab5896a1b6cc",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/3c5ef3f892e34f539c294c2479494413.jpg",
+      "mime": "image/jpeg",
+      "bytes": 94044,
+      "sha256": "8333091ef6a546dc84cd20a0b554f306bbde85cc6c7920b2dac9b22841269fc2",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/8ea240e2171043b295e2c4d28b56a7ca.jpg",
+      "mime": "image/jpeg",
+      "bytes": 92729,
+      "sha256": "e7a6c4d998b8e6bb409c8e3d32bf539086a6f27cde923d313ac7198f7f60030d",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/115eb9c81d07491dbacc0c5bdf08d50b.jpg",
+      "mime": "image/jpeg",
+      "bytes": 131383,
+      "sha256": "b64136eee74c2d0b7d837eb286ab88e1cde941dd4ab34c65317498a62494f927",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/5bb2ab439f324c9eb03ef7130c6ff7cc.jpg",
+      "mime": "image/jpeg",
+      "bytes": 136309,
+      "sha256": "445bf6b48d0e385e0560d38a218a1232b1c61a1d9dea240fd071b72f8f88b2fe",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/ff912588807e47249ecae1b8fa111777.jpg",
+      "mime": "image/jpeg",
+      "bytes": 126663,
+      "sha256": "826a1385f0ba4f945cc1f81bc7f3ed7d34701bd1bbe4f903d4e453cc3be20186",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/5f4a858fd3654858838551bb8da9cc57.jpg",
+      "mime": "image/jpeg",
+      "bytes": 127161,
+      "sha256": "7f27ecf9bc393304909c20159d9fa6517979b5360b3293f94ad903ef9a8d6aca",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/5857b983c74f4d9e993d63a154247b0b.jpg",
+      "mime": "image/jpeg",
+      "bytes": 121612,
+      "sha256": "e6a362b4aabc8755b302af8fa0c954aa7cfe3481a3be01c49457319c6b878843",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/1833a7a3fe7e4ec3a5e975176c71ed9f.jpg",
+      "mime": "image/jpeg",
+      "bytes": 121934,
+      "sha256": "362900a78230e9d7c1ee9f51512973eadb862b35569bd0727d9a25c8aa0588d7",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/f712b6019aa94fd2ba1c530d829360e0.jpg",
+      "mime": "image/jpeg",
+      "bytes": 96135,
+      "sha256": "a878a6272d0730a53e834ecf852fdafb859c3c766d89d28bb574a806d663fbeb",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/293c0b62fbfa494589710591b9e24272.jpg",
+      "mime": "image/jpeg",
+      "bytes": 112766,
+      "sha256": "c4254d58485f3f790a630d73a22d8404e86784b465801f34e1597bc3dd1ce3f0",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/e515a2a1e6844c1484a046900e2cd2d6.jpg",
+      "mime": "image/jpeg",
+      "bytes": 60124,
+      "sha256": "5bf8507ee5d86111a375d97a2453012d85cffdfc9909f0a9583875feb28b2456",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/b27a931994bb45c6934092b08d5279ea.jpg",
+      "mime": "image/jpeg",
+      "bytes": 111753,
+      "sha256": "1d6984c9781e4a00ba3c774f2dfb5cecb317556f170423ee633c88b597718e64",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/6223aeab14e84371bfe3423116324642.jpg",
+      "mime": "image/jpeg",
+      "bytes": 127161,
+      "sha256": "7f27ecf9bc393304909c20159d9fa6517979b5360b3293f94ad903ef9a8d6aca",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/27f211efd40042dba112b92332c39427.jpg",
+      "mime": "image/jpeg",
+      "bytes": 153782,
+      "sha256": "ec83f02783d40ef8a8795be61b00e239591a9e93cfda81c1688b83e5c8d77498",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/84ab79f1bfdd4ca89c433aa0e9efd356.jpg",
+      "mime": "image/jpeg",
+      "bytes": 85680,
+      "sha256": "4e05c2834099e5b4ce224aef152d5f0e40d0f59c6b8e18279c2e01c329065682",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg",
+      "mime": "image/jpeg",
+      "bytes": 95339,
+      "sha256": "409742bd3103179d5949178ddd1f75727b910e3bba13b5574e67f098490f59a3",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/70c6e277a2104f7e8b19c85da0591235.jpg",
+      "mime": "image/jpeg",
+      "bytes": 92273,
+      "sha256": "d18b0edb825c61c697124f22594043f476f7c0663d0de3a827bd8db30f99e779",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/dabf10dffb464c6ea0926511090b65d2.jpg",
+      "mime": "image/jpeg",
+      "bytes": 133480,
+      "sha256": "b3afb666ec8024a6f83bf3fe4d48d4e4fd3e5c46bb4a74ffecee087a20e3cfd0",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/01a61a5b9ed74fbca32360b9f3bff664.jpg",
+      "mime": "image/jpeg",
+      "bytes": 116709,
+      "sha256": "54550e4758b24ba2c85715b7988a8c0466fb27574d4efe1983e92fc224d79e11",
+      "snapshot": null
+    },
+    {
+      "location": "https://ecommadmin.girnahealthcare.net/uploads/products/8ea502f1accc4652b22598e5e72ecf70.jpg",
+      "mime": "image/jpeg",
+      "bytes": 104511,
+      "sha256": "f92bcc7cbf1e8a20d1ce59837235cd074c07df2ad22a3906cf6c96480da9458b",
+      "snapshot": null
+    },
+    {
+      "location": "https://girnahealthcare.net/product-placeholder.svg",
+      "mime": "image/svg+xml",
+      "bytes": 578,
+      "sha256": "3d59bb64ec0db5c16e84378323e55ce9dffc8426160d7c82ca69bb3093bd9fd9",
+      "snapshot": null
+    },
+    {
+      "location": "https://girnahealthcare.net/categories/home-care.png",
+      "mime": "image/png",
+      "bytes": 1795347,
+      "sha256": "9e9c92369be13372a06eec086c045bdfdcdd99a86b260adedbeedb6a608204d8",
+      "snapshot": null
+    },
+    {
+      "location": "https://girnahealthcare.net/categories/personal-care.png",
+      "mime": "image/png",
+      "bytes": 1727248,
+      "sha256": "5422e4018aa0f2159e792f51f3b552a0496ed2bfddb272192bd3600b03c3dbc8",
+      "snapshot": null
+    },
+    {
+      "location": "https://girnahealthcare.net/slider/image3-pvt-ltd.png",
+      "mime": "image/png",
+      "bytes": 1911747,
+      "sha256": "747d09892811db317af83fd81cee49943e10cade0ba711b5ae1d8a25912b802c",
+      "snapshot": null
+    },
+    {
+      "location": "https://girnahealthcare.net/slider/image2.png",
+      "mime": "image/png",
+      "bytes": 1926445,
+      "sha256": "f2bcccb77bcc4e86a9e62e07e502ab9394c380a3b1ac805307ea143b780216e1",
+      "snapshot": null
+    },
+    {
+      "location": "https://girnahealthcare.net/slider/image1-pvt-ltd.png",
+      "mime": "image/png",
+      "bytes": 1904054,
+      "sha256": "aeefe8a48fe25e1c3a886699c826b33519d03d738c8db72579b321b53e3282a6",
+      "snapshot": null
+    },
+    {
+      "location": "https://girnahealthcare.net/girna-healthcare-pvt-ltd.png",
+      "mime": "image/png",
+      "bytes": 449165,
+      "sha256": "0e793665b2426bd475522fc0a83a64cd9d749c73a518babbdf7d5a964f14f317",
+      "snapshot": null
+    },
+    {
+      "location": "https://girnahealthcare.net/template.css?v=20261020-admin4",
+      "mime": "text/css",
+      "bytes": 39578,
+      "sha256": "e52901b04b741fc180c703a82f236a5c782e61b797e6684417db368f2af916ea",
+      "snapshot": "original-source/snapshots/archive-stylesheet-32.css"
+    },
+    {
+      "location": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap",
+      "mime": "text/css",
+      "bytes": 10045,
+      "sha256": "09381029c17f8153fca169741b7ca549e44bc7db5344e1a18394c42816e8d792",
+      "snapshot": "original-source/snapshots/archive-stylesheet-33.css"
+    }
+  ],
+  "liveSnapshots": [
+    {
+      "url": "https://girnahealthcare.net/",
+      "finalUrl": "https://girnahealthcare.net/",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 47605,
+      "file": "original-source/snapshots/live/index.html",
+      "sha256": "334f8daef2a649faa7f4079d33f9a6edd7a0a3109d1b22877580857872411e10"
+    },
+    {
+      "url": "https://girnahealthcare.net/api/catalog",
+      "finalUrl": "https://girnahealthcare.net/api/catalog",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 802,
+      "file": "original-source/snapshots/live/api-catalog.json",
+      "sha256": "fc82181b9c28f01676e3ebcb8406343f419ccdd9ebbbcde1b9b6b3bf73965096"
+    },
+    {
+      "url": "https://girnahealthcare.net/api/products",
+      "finalUrl": "https://girnahealthcare.net/api/products",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 77962,
+      "file": "original-source/snapshots/live/api-products.json",
+      "sha256": "e73cfad2e75de33adf0390363ab6d8993800c907ee3e22e36fcd55d50aa2dafa"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap",
+      "finalUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 1762,
+      "file": "original-source/snapshots/live/google-fonts.css",
+      "sha256": "10315bd15043d32bea6cdf32ede2061c910c88f2103146da63fa77f07a49a88f"
+    },
+    {
+      "url": "https://girnahealthcare.net/template.css?v=20261020-admin4",
+      "finalUrl": "https://girnahealthcare.net/template.css?v=20261020-admin4",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 38712,
+      "file": "original-source/snapshots/live/template.css",
+      "sha256": "9ed95f10a9a146a7ecf1fe922ad9644acc88d86976a9baf446b0b4db6defe525"
+    },
+    {
+      "url": "https://girnahealthcare.net/store.js?v=20261020-admin4",
+      "finalUrl": "https://girnahealthcare.net/store.js?v=20261020-admin4",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 62991,
+      "file": "original-source/snapshots/live/store.js",
+      "sha256": "2def5b38d8c9846eeac31f092e90105854896a622bb9761d489ae587a766388e"
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://girnahealthcare.net/robots.txt",
+      "finalUrl": "https://girnahealthcare.net/robots.txt",
+      "status": 404,
+      "contentType": null,
+      "bytes": 0
+    },
+    {
+      "url": "https://girnahealthcare.net/sitemap.xml",
+      "finalUrl": "https://girnahealthcare.net/sitemap.xml",
+      "status": 404,
+      "contentType": null,
+      "bytes": 0
+    },
+    {
+      "url": "https://girnahealthcare.net/",
+      "finalUrl": "https://girnahealthcare.net/",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 47605
+    },
+    {
+      "url": "https://girnahealthcare.net/api/catalog",
+      "finalUrl": "https://girnahealthcare.net/api/catalog",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 802
+    },
+    {
+      "url": "https://girnahealthcare.net/api/products",
+      "finalUrl": "https://girnahealthcare.net/api/products",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 77962
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap",
+      "finalUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 1762
+    },
+    {
+      "url": "https://girnahealthcare.net/template.css?v=20261020-admin4",
+      "finalUrl": "https://girnahealthcare.net/template.css?v=20261020-admin4",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 38712
+    },
+    {
+      "url": "https://girnahealthcare.net/store.js?v=20261020-admin4",
+      "finalUrl": "https://girnahealthcare.net/store.js?v=20261020-admin4",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 62991
+    },
+    {
+      "url": "https://girnahealthcare.net/product-placeholder.svg",
+      "finalUrl": "https://girnahealthcare.net/product-placeholder.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 578
+    },
+    {
+      "url": "https://girnahealthcare.net/categories/home-care.png",
+      "finalUrl": "https://girnahealthcare.net/categories/home-care.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1795347
+    },
+    {
+      "url": "https://girnahealthcare.net/slider/image2.png",
+      "finalUrl": "https://girnahealthcare.net/slider/image2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1926445
+    },
+    {
+      "url": "https://girnahealthcare.net/categories/food-beverages.png",
+      "finalUrl": "https://girnahealthcare.net/categories/food-beverages.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2078613
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/8ea502f1accc4652b22598e5e72ecf70.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/8ea502f1accc4652b22598e5e72ecf70.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 104511
+    },
+    {
+      "url": "https://girnahealthcare.net/slider/image1-pvt-ltd.png",
+      "finalUrl": "https://girnahealthcare.net/slider/image1-pvt-ltd.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1904054
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/96f3a992a88f485ca94bf11bc0cf9586.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/96f3a992a88f485ca94bf11bc0cf9586.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 220543
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/d1240ef4dcf04b77934585e517dec4b8.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/d1240ef4dcf04b77934585e517dec4b8.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 248650
+    },
+    {
+      "url": "https://girnahealthcare.net/categories/healthcare.png",
+      "finalUrl": "https://girnahealthcare.net/categories/healthcare.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1853904
+    },
+    {
+      "url": "https://girnahealthcare.net/slider/image3-pvt-ltd.png",
+      "finalUrl": "https://girnahealthcare.net/slider/image3-pvt-ltd.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1911747
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/72e6458a68b840129fba8102a9e6e3b9.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/72e6458a68b840129fba8102a9e6e3b9.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 212390
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/01a61a5b9ed74fbca32360b9f3bff664.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/01a61a5b9ed74fbca32360b9f3bff664.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 116709
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/dabf10dffb464c6ea0926511090b65d2.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/dabf10dffb464c6ea0926511090b65d2.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 133480
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/554205d39510453c850958efa2ae292e.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/554205d39510453c850958efa2ae292e.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 165612
+    },
+    {
+      "url": "https://girnahealthcare.net/categories/personal-care.png",
+      "finalUrl": "https://girnahealthcare.net/categories/personal-care.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1727248
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/70c6e277a2104f7e8b19c85da0591235.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/70c6e277a2104f7e8b19c85da0591235.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 92273
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/84ab79f1bfdd4ca89c433aa0e9efd356.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/84ab79f1bfdd4ca89c433aa0e9efd356.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 85680
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 95339
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/0e1397961ed04150a03b415bfed996ab.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/0e1397961ed04150a03b415bfed996ab.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 229548
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/6fc3e4887a304655a9f15fcd959f5f0c.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/6fc3e4887a304655a9f15fcd959f5f0c.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 293301
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e515a2a1e6844c1484a046900e2cd2d6.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e515a2a1e6844c1484a046900e2cd2d6.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 60124
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/884f878b254c487cac84c9cdd1e55b39.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/884f878b254c487cac84c9cdd1e55b39.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 238877
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/f712b6019aa94fd2ba1c530d829360e0.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/f712b6019aa94fd2ba1c530d829360e0.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 96135
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/b27a931994bb45c6934092b08d5279ea.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/b27a931994bb45c6934092b08d5279ea.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 111753
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/0299dbd954b44ba1acd66af6c0b1c698.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/0299dbd954b44ba1acd66af6c0b1c698.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 278645
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/6223aeab14e84371bfe3423116324642.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/6223aeab14e84371bfe3423116324642.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 127161
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/591b8bf49aad45b3a1ddcb3b38220fa9.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/591b8bf49aad45b3a1ddcb3b38220fa9.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 283634
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/1833a7a3fe7e4ec3a5e975176c71ed9f.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/1833a7a3fe7e4ec3a5e975176c71ed9f.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 121934
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/6f60eaa4862141e58454f498522c31e5.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/6f60eaa4862141e58454f498522c31e5.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 269382
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/27f211efd40042dba112b92332c39427.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/27f211efd40042dba112b92332c39427.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 153782
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/293c0b62fbfa494589710591b9e24272.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/293c0b62fbfa494589710591b9e24272.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 112766
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/c7d6afa94b9645d18f8addac24377d37.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/c7d6afa94b9645d18f8addac24377d37.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 279577
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/2816dbc157764f97adec9c9a3d5dd587.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/2816dbc157764f97adec9c9a3d5dd587.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 112314
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/7972a6245e42473eb47e6ac8bdc887c0.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/7972a6245e42473eb47e6ac8bdc887c0.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 321217
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/dda13e46ae614fa2881f60d432c575ad.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/dda13e46ae614fa2881f60d432c575ad.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 108897
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/6b86e038a88f4aac910c6b842d72a4b5.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/6b86e038a88f4aac910c6b842d72a4b5.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 354572
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/6c6b6a73e74d49f9a607aced3f1a91a0.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/6c6b6a73e74d49f9a607aced3f1a91a0.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 261323
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/b079e30703794ea6b4c2dfbd69ebd606.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/b079e30703794ea6b4c2dfbd69ebd606.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 114387
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/cf079a5a54bb4a509196b5a832723956.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/cf079a5a54bb4a509196b5a832723956.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 88668
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/b91181a5a7cd4aaf9905d93250b50879.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/b91181a5a7cd4aaf9905d93250b50879.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 252471
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/72a36a23040b424989e997b54c67a5a4.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/72a36a23040b424989e997b54c67a5a4.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 267040
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/92749861911b4ff886ae33ef8501bb33.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/92749861911b4ff886ae33ef8501bb33.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 128592
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/407de9f99d034255a982b24042b6a8dd.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/407de9f99d034255a982b24042b6a8dd.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 176211
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/2843dffae7fb4c78ba453364dec69065.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/2843dffae7fb4c78ba453364dec69065.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 145505
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/a25cdf85faf7419b830a5bc18820eaa1.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/a25cdf85faf7419b830a5bc18820eaa1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 268228
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/5857b983c74f4d9e993d63a154247b0b.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/5857b983c74f4d9e993d63a154247b0b.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 121612
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/5f4a858fd3654858838551bb8da9cc57.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/5f4a858fd3654858838551bb8da9cc57.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 127161
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/37fa3b6c1d2f488bbed3ac63119f6aba.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/37fa3b6c1d2f488bbed3ac63119f6aba.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 99359
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/a9d1ac8908c94570ba7d555cbe9c56f3.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/a9d1ac8908c94570ba7d555cbe9c56f3.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 255253
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/3c5ef3f892e34f539c294c2479494413.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/3c5ef3f892e34f539c294c2479494413.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 94044
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/8ea240e2171043b295e2c4d28b56a7ca.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/8ea240e2171043b295e2c4d28b56a7ca.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 92729
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/888a0dbb42294cc783f6e55e0a27a9f7.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/888a0dbb42294cc783f6e55e0a27a9f7.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 247971
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/b3b18987623e4eaaa231b1b51b1741c4.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/b3b18987623e4eaaa231b1b51b1741c4.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 108380
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/acd3ae293ae947a5b699f4f1a929f36b.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/acd3ae293ae947a5b699f4f1a929f36b.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 118491
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/a6e6f75695f74cf8ab699bb42b186dff.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/a6e6f75695f74cf8ab699bb42b186dff.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 103271
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/40b0508c2c264bf5acc5fb8d0dfb9043.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/40b0508c2c264bf5acc5fb8d0dfb9043.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 92594
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/a8f2c13f301540c4b3fe06587e7b83a6.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/a8f2c13f301540c4b3fe06587e7b83a6.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 99477
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/620b289a18db420787997bd979811620.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/620b289a18db420787997bd979811620.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 90274
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/fe97b78f6dd04c7e99a5ca8182a1308d.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/fe97b78f6dd04c7e99a5ca8182a1308d.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 133570
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/bd570ada7b3a4229bb7e1a5110493b3a.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/bd570ada7b3a4229bb7e1a5110493b3a.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 96406
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/f1340ea0758e4c4bbf44afb7d8a4735a.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/f1340ea0758e4c4bbf44afb7d8a4735a.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 87999
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/7cbfa1e038a34eb1a0fbf1351f04566e.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/7cbfa1e038a34eb1a0fbf1351f04566e.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 198923
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/51b70e8235af4112924f9fae432bb749.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/51b70e8235af4112924f9fae432bb749.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 85307
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/56a8f29251004aa6a308fdaabc1d9515.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/56a8f29251004aa6a308fdaabc1d9515.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 96497
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/6d3e11e00bc547109d7e18393b2c2889.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/6d3e11e00bc547109d7e18393b2c2889.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 70590
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/4cdeac48f8094352ab7bd8db067d71bb.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/4cdeac48f8094352ab7bd8db067d71bb.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 91248
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/8adf6b4a32394d3f944ba7313e3d67d8.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/8adf6b4a32394d3f944ba7313e3d67d8.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 75414
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/5345cf9706664c5cbca990a3de00b672.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/5345cf9706664c5cbca990a3de00b672.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 79696
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e3c38115048b45e9885e4590b11a739e.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e3c38115048b45e9885e4590b11a739e.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 87046
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/c7617865b50f4227b9e7864cf90ba846.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/c7617865b50f4227b9e7864cf90ba846.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 81386
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/cb61834dd29a4ffd8fda24293ca8d3ba.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/cb61834dd29a4ffd8fda24293ca8d3ba.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 95781
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/b8a6e8fa013a448fa0fa808d37339afc.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/b8a6e8fa013a448fa0fa808d37339afc.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 67524
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/d6443f1fe07c480f9d7e7c0e95af718f.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/d6443f1fe07c480f9d7e7c0e95af718f.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 84641
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/6166df7fc2cc48828a2d006bc442f104.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/6166df7fc2cc48828a2d006bc442f104.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 102282
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/0889f1cbbc7a453bb8805b08bef13854.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/0889f1cbbc7a453bb8805b08bef13854.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 93142
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/0138a32c657b4a5ab46bdf000ec8b4fb.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/0138a32c657b4a5ab46bdf000ec8b4fb.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 94837
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/8358a19e372140d3a7b6c4be8a1a2096.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/8358a19e372140d3a7b6c4be8a1a2096.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 83544
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/c6bd894f8e0a4341908f330128487d4b.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/c6bd894f8e0a4341908f330128487d4b.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 85248
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/97e4bc68aed64adc98b1c25333a1489f.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/97e4bc68aed64adc98b1c25333a1489f.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 97199
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/4bdc697d45e54f6e806b10a5380930a4.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/4bdc697d45e54f6e806b10a5380930a4.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 102977
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/81cf77b250144486b1b680fd723af4a7.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/81cf77b250144486b1b680fd723af4a7.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 93923
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/44918e1d056f42ed9a750e863e074978.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/44918e1d056f42ed9a750e863e074978.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 96598
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/0bd22f621ff44632981ae6c3d6d0c047.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/0bd22f621ff44632981ae6c3d6d0c047.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 106764
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/09ac16cc38ca4908ba956b848336ceb1.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/09ac16cc38ca4908ba956b848336ceb1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 114317
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/f6e625f96d0041fd86f1d98e01bbb12f.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/f6e625f96d0041fd86f1d98e01bbb12f.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 220752
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/ea150c1ce9894c44bfd0fc648c0cb317.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/ea150c1ce9894c44bfd0fc648c0cb317.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 105472
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/c43aa5cdf6054b0ea8ae0b4b5a08234a.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/c43aa5cdf6054b0ea8ae0b4b5a08234a.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 211165
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/31b612326da24306bf7e46c19dfbfdd8.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/31b612326da24306bf7e46c19dfbfdd8.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 117703
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/2e8ee0d1777d436a9d396c1e610873e4.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/2e8ee0d1777d436a9d396c1e610873e4.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 204948
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/cd23687662f345648687573bdbebfc28.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/cd23687662f345648687573bdbebfc28.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 70109
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e3523f2dd77a41238203083abe9e888e.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e3523f2dd77a41238203083abe9e888e.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 117987
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/2f037892f4234bc483bbc055999b34d4.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/2f037892f4234bc483bbc055999b34d4.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 86959
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/cce942b00d734a82beeadb3f9dc79239.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/cce942b00d734a82beeadb3f9dc79239.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 106699
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/96beac9afb1c4b128eb91dc8a37dc5d7.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/96beac9afb1c4b128eb91dc8a37dc5d7.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 85955
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/3e5490050a6b4efd83a12b0cd07b9351.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/3e5490050a6b4efd83a12b0cd07b9351.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 230979
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e5b084eb5e3646389470e3905e51e097.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e5b084eb5e3646389470e3905e51e097.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 232429
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/bae00b684fe6421d84bc72b526c4977d.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/bae00b684fe6421d84bc72b526c4977d.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 79702
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/96b377540a2044bd91e0d1162929d4c3.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/96b377540a2044bd91e0d1162929d4c3.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 62592
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/64998e2f780b468fb79c4d02628ef82a.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/64998e2f780b468fb79c4d02628ef82a.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 204973
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/329d680f93364ea0a4062920a740220e.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/329d680f93364ea0a4062920a740220e.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 208434
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/9a5f381b8ccb49d3a64264f29952efb2.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/9a5f381b8ccb49d3a64264f29952efb2.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 214859
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/faa515084f494fa6bb8248c345226785.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/faa515084f494fa6bb8248c345226785.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 103787
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/61cc99d2c05e416993c7946e6b10b91f.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/61cc99d2c05e416993c7946e6b10b91f.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 221383
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/96a02151a3a742938305e1a0e0ec1924.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/96a02151a3a742938305e1a0e0ec1924.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 107997
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/d91019f444ce44ffa0f05c133be210fb.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/d91019f444ce44ffa0f05c133be210fb.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 254603
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/50b5acaa6bfe4c57b8bec2edd707b21e.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/50b5acaa6bfe4c57b8bec2edd707b21e.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 292660
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/80bdeed1ae1648cf9e6655fb61f48763.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/80bdeed1ae1648cf9e6655fb61f48763.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 114022
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/856a9c024f29422fac9b5c4d882e684d.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/856a9c024f29422fac9b5c4d882e684d.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 255227
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/1cc80f3193f34a25805da6e7312719ac.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/1cc80f3193f34a25805da6e7312719ac.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 131340
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/0c37e744133048a983a8f0799f9b53e1.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/0c37e744133048a983a8f0799f9b53e1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 207748
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e9f85e56b7a9435eb4d55c332d4cdcba.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e9f85e56b7a9435eb4d55c332d4cdcba.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 228952
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/3da7a24a100f4bebbb38f77ecf3ee12c.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/3da7a24a100f4bebbb38f77ecf3ee12c.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 234659
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/65f2a7341fce4d1d8e7de0ccaba3201b.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/65f2a7341fce4d1d8e7de0ccaba3201b.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 159441
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/8ccbf64cd4394fd28161be6725e86875.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/8ccbf64cd4394fd28161be6725e86875.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 93285
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/4f91c7a802e64cdabbb43afe98661c14.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/4f91c7a802e64cdabbb43afe98661c14.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 123512
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/2e211f3a6ea64e32931af766a36792e3.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/2e211f3a6ea64e32931af766a36792e3.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 131562
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/edf4646ab7d742629b5136382638b2c2.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/edf4646ab7d742629b5136382638b2c2.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 247132
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/cf1f131c2b2c4b739ea7342d93216b0e.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/cf1f131c2b2c4b739ea7342d93216b0e.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 129110
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/cb9ff176427b4f3d9e64b5bddc66a45d.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/cb9ff176427b4f3d9e64b5bddc66a45d.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 280736
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/59b20dc7ca704bf8a6e66e7a9fb6d022.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/59b20dc7ca704bf8a6e66e7a9fb6d022.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 251230
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/a022798d10eb4e09b4f7e827571780b9.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/a022798d10eb4e09b4f7e827571780b9.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 78326
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e116fc5d1f794b6f8f2d3cb737032d39.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e116fc5d1f794b6f8f2d3cb737032d39.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 267112
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/42fc4536cabb4608b84421a98764a18c.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/42fc4536cabb4608b84421a98764a18c.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 111658
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/4d5d91b67034431b8761007ece4b6df3.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/4d5d91b67034431b8761007ece4b6df3.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 113012
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/cd09710dfe3748a8bfe8ca82e7e01636.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/cd09710dfe3748a8bfe8ca82e7e01636.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 268459
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/9300682b581c4e549423f768e8c0e689.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/9300682b581c4e549423f768e8c0e689.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 62985
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/26343323d13a4b569c1468da0fafb9c1.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/26343323d13a4b569c1468da0fafb9c1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 260735
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/07dcaa3e4531440f89b3bb8a2201581e.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/07dcaa3e4531440f89b3bb8a2201581e.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 108615
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/46465a6a70164a85a96cd9c3be18cd5f.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/46465a6a70164a85a96cd9c3be18cd5f.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 308252
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/c443b3fb5dee4597bede336281bd614a.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/c443b3fb5dee4597bede336281bd614a.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 261034
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/27d80880fa6448cc86add35b0dc7adcb.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/27d80880fa6448cc86add35b0dc7adcb.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 143983
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/04c6826ccb254627b1cd07d3ae1e73d4.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/04c6826ccb254627b1cd07d3ae1e73d4.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 270962
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e4434a127cca41d2916efd4fd1925e0a.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e4434a127cca41d2916efd4fd1925e0a.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 250036
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/0ffcad36a3aa4bf993ab1447c22100fa.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/0ffcad36a3aa4bf993ab1447c22100fa.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 100849
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/c869d06141324fc3b68b1ffe093916dc.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/c869d06141324fc3b68b1ffe093916dc.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 110689
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/1bb8a727764443f8b946b2e05bb37902.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/1bb8a727764443f8b946b2e05bb37902.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 101374
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/774b6af0f7324c8cb25247111fddb49f.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/774b6af0f7324c8cb25247111fddb49f.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 75169
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/6512035fb2fc44c988deaee3ce5a9aac.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/6512035fb2fc44c988deaee3ce5a9aac.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 57351
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/cf67382dd9d74db3819ca62f7e0fb13c.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/cf67382dd9d74db3819ca62f7e0fb13c.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 299903
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/9360d4fa36bd4ea084f3e045c97e8015.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/9360d4fa36bd4ea084f3e045c97e8015.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 254512
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/ae03c37e2f314575a9a51eb1bba5953b.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/ae03c37e2f314575a9a51eb1bba5953b.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 121261
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/83ed7940a22b402790dc0f1bab065085.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/83ed7940a22b402790dc0f1bab065085.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 89128
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/00ee5455304f4ebcab8a7b2e780e666d.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/00ee5455304f4ebcab8a7b2e780e666d.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 322684
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/870bf9d58d314320b604a82897e66b36.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/870bf9d58d314320b604a82897e66b36.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 82763
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/a699e76328374758a6c7d1448a76ae94.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/a699e76328374758a6c7d1448a76ae94.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 88364
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e25d8cd11d8e4d66b099dc07af902958.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e25d8cd11d8e4d66b099dc07af902958.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 242105
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e93ef57c6d704351b05a69c8a17b39ce.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e93ef57c6d704351b05a69c8a17b39ce.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 107953
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/1f0bb1dde95f4f7eb3f79f0085746a42.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/1f0bb1dde95f4f7eb3f79f0085746a42.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 120066
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/5bf4fdf721864d65b835894abadb0bbf.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/5bf4fdf721864d65b835894abadb0bbf.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 105206
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/43a6e9d3faf8445eac028c1d327ef5a7.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/43a6e9d3faf8445eac028c1d327ef5a7.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 70965
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/b2d0478ae39e45db8b1709450cbdb267.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/b2d0478ae39e45db8b1709450cbdb267.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 70855
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/17dcbbffe95b471e8ee99c4fb43d40c4.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/17dcbbffe95b471e8ee99c4fb43d40c4.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 83516
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/b6b8374735204dc6878e619dda339627.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/b6b8374735204dc6878e619dda339627.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 73722
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/2745ab3ebce84fbea50f16f700c2e035.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/2745ab3ebce84fbea50f16f700c2e035.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 67650
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/f3a091478955439fbe9129b26693717e.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/f3a091478955439fbe9129b26693717e.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 89906
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/6f25eaa5d0034fe2b6bc58496ccae790.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/6f25eaa5d0034fe2b6bc58496ccae790.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 279662
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e1bcbdc9c58b4ec7937254c88d56c87a.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e1bcbdc9c58b4ec7937254c88d56c87a.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 252629
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/2a433558c65e420f88ee7add137751f9.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/2a433558c65e420f88ee7add137751f9.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 273950
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/a5fa21d282aa4527be9b3f7dbb44c459.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/a5fa21d282aa4527be9b3f7dbb44c459.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 109751
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/2057537b552c455aa21be60d5f36ec90.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/2057537b552c455aa21be60d5f36ec90.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 274052
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/5e91b69ca43a4f67ba73c99a07395fc5.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/5e91b69ca43a4f67ba73c99a07395fc5.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 114505
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/f86507a3d94a4819934263b8882fefc3.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/f86507a3d94a4819934263b8882fefc3.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 335931
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/2f3e89d9e0bb4e3988fcce300530b02a.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/2f3e89d9e0bb4e3988fcce300530b02a.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 336274
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/356e009bbb00410b8e6557d05fc379f7.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/356e009bbb00410b8e6557d05fc379f7.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 119853
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/6d23153334e949698a9aed018ded8925.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/6d23153334e949698a9aed018ded8925.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 356839
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/52710eddbbf64f1f96ccfe242d96abd2.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/52710eddbbf64f1f96ccfe242d96abd2.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 116534
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/5298dbccea5c4cb683d7c5641cee0bcc.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/5298dbccea5c4cb683d7c5641cee0bcc.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 301816
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/c949062a15f44a0898f96fbd8df0d994.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/c949062a15f44a0898f96fbd8df0d994.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 294006
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/be4f6c31714448a88ddeba58214efd9e.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/be4f6c31714448a88ddeba58214efd9e.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 304271
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/ff912588807e47249ecae1b8fa111777.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/ff912588807e47249ecae1b8fa111777.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 126663
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/5bb2ab439f324c9eb03ef7130c6ff7cc.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/5bb2ab439f324c9eb03ef7130c6ff7cc.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 136309
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/115eb9c81d07491dbacc0c5bdf08d50b.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/115eb9c81d07491dbacc0c5bdf08d50b.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 131383
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/76321d35a16d40e5869832ea5b2b67de.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/76321d35a16d40e5869832ea5b2b67de.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 315440
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/ce835708b8f04998a4d8a1906fa04980.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/ce835708b8f04998a4d8a1906fa04980.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 108663
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/c00f6bb4b5e74157b53c27b7eae3cde4.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/c00f6bb4b5e74157b53c27b7eae3cde4.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 297170
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/22cfe04680954db1a9de4ac6c1833eda.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/22cfe04680954db1a9de4ac6c1833eda.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 270108
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/ff57e63c7cfa48c28ead3b76f888ad68.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/ff57e63c7cfa48c28ead3b76f888ad68.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 314471
+    },
+    {
+      "url": "https://girnahealthcare.net/care-0.svg",
+      "finalUrl": "https://girnahealthcare.net/care-0.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1058
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/93c893b640144383b65f036ae8e08159.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/93c893b640144383b65f036ae8e08159.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 301666
+    },
+    {
+      "url": "https://girnahealthcare.net/care-1.svg",
+      "finalUrl": "https://girnahealthcare.net/care-1.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1113
+    },
+    {
+      "url": "https://girnahealthcare.net/care-2.svg",
+      "finalUrl": "https://girnahealthcare.net/care-2.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1030
+    },
+    {
+      "url": "https://ecommadmin.girnahealthcare.net/uploads/products/e78d0127a865487b843aee4fcb3d0019.jpg",
+      "finalUrl": "https://ecommadmin.girnahealthcare.net/uploads/products/e78d0127a865487b843aee4fcb3d0019.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 350389
+    },
+    {
+      "url": "https://girnahealthcare.net/favicon.png",
+      "finalUrl": "https://girnahealthcare.net/favicon.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 171463
+    },
+    {
+      "url": "https://girnahealthcare.net/girna-healthcare-pvt-ltd.png",
+      "finalUrl": "https://girnahealthcare.net/girna-healthcare-pvt-ltd.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 449165
+    },
+    {
+      "url": "https://girnahealthcare.net/payment-qr.png",
+      "finalUrl": "https://girnahealthcare.net/payment-qr.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 245966
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/OFL.txt",
+      "finalUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/OFL.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 4449
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/OFL.txt",
+      "finalUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/OFL.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 4385
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf",
+      "finalUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 123536
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKd3vUDQ.ttf",
+      "finalUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKd3vUDQ.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 123608
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebukDQ.ttf",
+      "finalUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebukDQ.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 123672
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8V1s.ttf",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8V1s.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 156188
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrFJA.ttf",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrFJA.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 154628
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9V1s.ttf",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9V1s.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 152860
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgFE_.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgFE_.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 21152
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgFE_.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgFE_.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 9112
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6V1s.ttf",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6V1s.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 151516
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgFE_.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgFE_.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 21140
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7V1s.ttf",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7V1s.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 150292
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1xlFQ.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1xlFQ.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 7840
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z11lFc-K.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z11lFc-K.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 39412
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 38404
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnecmNE.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnecmNE.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 5644
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 5484
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 7748
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 39084
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 5524
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 8000
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z11lFc-K.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z11lFc-K.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 39292
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlFc-K.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlFc-K.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 5432
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 7816
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z11lFc-K.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z11lFc-K.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 39252
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecg.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecg.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 7884
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1JlFc-K.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1JlFc-K.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 5524
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJbecmNE.woff2",
+      "finalUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJbecmNE.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 39660
+    }
+  ],
+  "views": [
+    {
+      "id": "home",
+      "heading": "Shop by Category",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "category",
+      "heading": null,
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "orders",
+      "heading": "My Orders",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "profile",
+      "heading": "Account",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "addresses",
+      "heading": "My Addresses",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "reviews",
+      "heading": "My Reviews",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "wishlist",
+      "heading": "My Wishlist",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "offers",
+      "heading": "Coupons & Offers",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "settings",
+      "heading": "Settings",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "privacy",
+      "heading": "Privacy Policy",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    },
+    {
+      "id": "about",
+      "heading": "About Girna Healthcare Pvt Ltd",
+      "url": "https://girnahealthcare.net/",
+      "kind": "Client-side view"
+    }
+  ],
+  "validation": {
+    "uniqueIds": true,
+    "duplicateSkuGroups": [],
+    "unmappedProducts": [],
+    "discountDiscrepancies": [],
+    "priceSourceMismatches": [],
+    "originalFilesMatch": true,
+    "redesignBytes": 0,
+    "brokenLocalReferences": []
+  },
+  "summary": {
+    "date": "2026-12-01",
+    "source": "https://girnahealthcare.net/",
+    "uniqueHttpPagesDiscovered": 1,
+    "uniqueHttpPagesAnalyzed": 1,
+    "applicationViewsDiscovered": 11,
+    "applicationViewsInspectedAsMarkup": 11,
+    "rawCategoryCount": 7,
+    "displayCategories": 5,
+    "uniqueProducts": 108,
+    "inStock": 102,
+    "productImages": 170,
+    "banners": 3,
+    "uniqueAssets": 233,
+    "duplicateOccurrences": 75,
+    "missingAssets": 0,
+    "liveAssetsWithLocalFallback": 0,
+    "productRecordsWithoutPrimaryImage": 0
+  }
+}

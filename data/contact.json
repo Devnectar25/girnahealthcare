@@ -1,0 +1,19 @@
+{
+  "emails": [
+    {
+      "address": "support@dealsvault.store",
+      "role": "Support",
+      "verification": "Published in storefront copy; mailbox and domain affiliation unverified"
+    },
+    {
+      "address": "privacy@dealsvault.store",
+      "role": "Privacy",
+      "verification": "Published in storefront copy; mailbox and domain affiliation unverified"
+    }
+  ],
+  "phone": null,
+  "officeAddress": null,
+  "contactPageUrl": null,
+  "socialLinks": null,
+  "source": "https://girnahealthcare.net/"
+}

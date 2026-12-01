@@ -1,0 +1,27 @@
+﻿# Homepage structure
+
+The home view introduces the brand, sends shoppers to categories and gives them a curated sample of the catalogue. On desktop the full-width shell frames a centered main container. On mobile all content keeps the same reading order. Each shelf has a link to the corresponding catalogue view.
+
+| Order and section | Layout and action | Verified source or condition |
+| --- | --- | --- |
+| 1. Announcement | Optional compact, single-line band and catalogue link. Allow wrapping in narrow or enlarged text layouts | Use the title tagline from [company data](../data/company.json) if needed. Omit by default until copy is approved |
+| 2. Header | Original logo links home, labeled search occupies the center, account, wishlist and cart on the right. Mobile places search on its own row | [Original logo](../assets/logos/girna-healthcare-pvt-ltd-0e793665b242.png), [navigation](../data/navigation.json), source icons from the manifest |
+| 3. Main navigation | Shop All plus the five category links. Active category indicated in text and visually. Menu on compact layouts | [Category names and order](../data/categories.json) |
+| 4. Hero | One slide visible at a time, ordered as captured. External HTML controls and real browse links or buttons show action without relying on the artwork lettering | [Banner data and three original files](../data/banners.json). Slide 1 opens Healthcare. Slides 2 and 3 open Personal Care |
+| 5. Shop by Category | Five image tiles and Shop All. Tile name remains visible independently of image | [Four original category graphics](../data/categories.json) and existing product placeholder for AAYURVEDA |
+| 6. Everyday Care | Product grid with up to six original products and a collection link | Original IDs **3, 5, 10, 13, 23, 53** from [homepage data](../data/homepage.json). Images by `primaryImagePath` |
+| 7. Everyday Value | Cream editorial band linking to Best Deals results. Use original verified copy “Explore current prices across our wellness & care range.” | [Everyday Value copy](../data/homepage.json). Text and colour surface suffice. No dedicated verified artwork or promotion expiry |
+| 8. Featured Products and Best Deals | Two labeled local tabs, Featured initially selected. Render only the active set and link to matching catalogue results | Featured original sequence **23, 13, 3, 5, 110, 10, 109, 108, 53, 70, 75, 60, 63**. Best Deals uses the verified discount field. Product images by ID |
+| 9. Healthcare and Wellness | Healthcare discovery tile with a few catalogue cards and a link to all Healthcare products. Personal Care and Home Care appear as related category links | [Featured Collections artwork and verified overlay descriptions](../data/homepage.json). Reuse the three original illustrations from the previously hidden section. Healthcare uses the 61 verified category members |
+| 10. Just For You | Curated product shelf and link to its original members | Original IDs **60, 63, 70, 75, 108, 109** from [homepage data](../data/homepage.json). Product images by ID |
+| 11. About Girna Healthcare | Brief verified company description and About link, with logo if useful | [Company data](../data/company.json). Use factual About copy |
+| 12. Support and shopping information | Guest-accessible help area with available Privacy and a short guide to using the local bag and wishlist | [Policies](../data/policies.json) and [contact records](../data/contact.json). Public support address conditional on ownership confirmation. Shipping, payments and service promises pending |
+| 13. Footer | Brand, Shop, About, and Privacy/support groups. Omit empty groups. Stack on mobile | Original logo, verified categories and About and Privacy. No empty social icons or speculative links |
+
+## Shelf rules
+
+- Initially display one row per shelf on tablet and desktop, capped at five cards and the active grid column count. Use up to four Healthcare cards. Mobile shows up to four cards per shelf in two rows where space permits. Recompute visible shelf exclusions on breakpoint changes while preserving the original source order. A shelf with two or three verified candidates keeps its natural length and alignment.
+- Render Everyday Care from the original order and reserve all six original Just For You IDs for their later shelf, even while only a subset is initially visible. For Featured, Healthcare and Best Deals, exclude the visible earlier shelves and the reserved IDs, then use their source order or ranking. When space is limited show fewer cards. Collection links always show the complete original membership or full matching catalogue results.
+- Rank Best Deals by displayed discount descending among in-stock products with a positive verified discount. Break ties by original catalogue order. Healthcare uses original feed order after the homepage exclusions. The catalogue preserves access to out-of-stock products and all 108 IDs.
+- Hero begins on the first slide. Use the stated category destinations and retain the original composition. Use neutral background space to accommodate varying banner proportions. Real browse controls remain legible on phones and have explicit accessible names.
+- Asset paths are sourced through the manifest and verified data so each embedded image can be traced back to the original. Reuse the source placeholder only where the source uses it or where an image fails at runtime, keeping the product name available.

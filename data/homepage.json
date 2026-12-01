@@ -1,0 +1,1371 @@
+{
+  "source": "https://girnahealthcare.net/",
+  "layoutOrder": [
+    "Hero carousel",
+    "Shop by Category",
+    "Everyday Care",
+    "Everyday Value",
+    "Featured Collections",
+    "Featured Products",
+    "Just For You"
+  ],
+  "hero": [
+    {
+      "position": 1,
+      "heading": "Care, Rooted in Nature",
+      "description": "Explore our healthcare and wellness range",
+      "altText": "Care, Rooted in Nature — Explore our healthcare and wellness range",
+      "action": "Shop healthcare — Care, Rooted in Nature",
+      "category": "Healthcare",
+      "artworkText": {
+        "heading": "Care, Rooted in Nature",
+        "description": "Explore our healthcare & wellness range.",
+        "cta": "Shop Now",
+        "callouts": [
+          "Natural Ingredients",
+          "Trusted Wellness",
+          "Better Everyday",
+          "Care for All"
+        ]
+      },
+      "imageUrl": "https://girnahealthcare.net/slider/image1-pvt-ltd.png",
+      "source": "https://girnahealthcare.net/",
+      "imagePath": "assets/banners/care-rooted-in-nature-aeefe8a48fe2.png"
+    },
+    {
+      "position": 2,
+      "heading": "Your Daily Care Ritual",
+      "description": "Hair, skin and body essentials",
+      "altText": "Your Daily Care Ritual — Hair, skin and body essentials",
+      "action": "Shop personal care — Your Daily Care Ritual",
+      "category": "Personal Care",
+      "artworkText": {
+        "heading": "2. Your Daily Care Ritual",
+        "description": "Hair, skin & body essentials.",
+        "cta": null,
+        "callouts": []
+      },
+      "imageUrl": "https://girnahealthcare.net/slider/image2.png",
+      "source": "https://girnahealthcare.net/",
+      "imagePath": "assets/banners/your-daily-care-ritual-f2bcccb77bcc.png"
+    },
+    {
+      "position": 3,
+      "heading": "Your Daily Care Ritual",
+      "description": "Personal care for everyday wellness",
+      "altText": "Your Daily Care Ritual — Personal care for everyday wellness",
+      "action": "Explore personal care — Your Daily Care Ritual",
+      "category": "Personal Care",
+      "artworkText": {
+        "heading": "Your Daily Care Ritual",
+        "description": "Hair, skin & body essentials.",
+        "cta": "Shop Now",
+        "callouts": [
+          "Gentle Care",
+          "Nourishes Naturally",
+          "Healthy Glow",
+          "For Everyday Wellness"
+        ]
+      },
+      "imageUrl": "https://girnahealthcare.net/slider/image3-pvt-ltd.png",
+      "source": "https://girnahealthcare.net/",
+      "imagePath": "assets/banners/your-daily-care-ritual-747d09892811.png"
+    }
+  ],
+  "shopByCategory": {
+    "heading": "Shop by Category",
+    "action": "View all →",
+    "categories": [
+      "Personal Care",
+      "Home Care",
+      "Food & Beverages",
+      "Healthcare",
+      "AAYURVEDA"
+    ]
+  },
+  "sections": [
+    {
+      "name": "Everyday Care",
+      "action": "See all →",
+      "productIds": [
+        3,
+        5,
+        10,
+        13,
+        23,
+        53
+      ],
+      "savedProductIds": [
+        3,
+        5,
+        10,
+        13,
+        23,
+        53
+      ],
+      "archivedProductIds": [
+        3,
+        5,
+        10,
+        13,
+        23,
+        53
+      ]
+    },
+    {
+      "name": "Featured Products",
+      "action": "View all →",
+      "productIds": [
+        23,
+        13,
+        3,
+        5,
+        110,
+        10,
+        109,
+        108,
+        53,
+        70,
+        75,
+        60,
+        63
+      ],
+      "savedProductIds": [
+        23,
+        13,
+        3,
+        5,
+        110,
+        10,
+        109,
+        108,
+        53,
+        70,
+        75,
+        60,
+        63
+      ],
+      "archivedProductIds": [
+        23,
+        13,
+        3,
+        5,
+        110,
+        10,
+        109,
+        108,
+        53,
+        70,
+        75,
+        60,
+        63
+      ]
+    },
+    {
+      "name": "Just For You",
+      "action": "More →",
+      "productIds": [
+        60,
+        63,
+        70,
+        75,
+        108,
+        109
+      ],
+      "savedProductIds": [
+        60,
+        63,
+        70,
+        75,
+        108,
+        109
+      ],
+      "archivedProductIds": [
+        60,
+        63,
+        70,
+        75,
+        108,
+        109
+      ]
+    }
+  ],
+  "everydayValue": {
+    "heading": "✦ Everyday Value",
+    "copy": "Explore current prices across our wellness & care range.",
+    "countdown": "Hidden in the template. Script initializes a timer relative to page load."
+  },
+  "featuredCollections": {
+    "hidden": true,
+    "cards": [
+      {
+        "title": "Healthcare",
+        "description": "Explore everyday wellness",
+        "alt": "Botanical wellness illustration",
+        "imageUrl": "https://girnahealthcare.net/care-0.svg",
+        "imagePath": "assets/promotions/healthcare-collection-3c2d5bff561c.svg"
+      },
+      {
+        "title": "Personal Care",
+        "description": "Hair, skin & body care",
+        "alt": "Personal care illustration",
+        "imageUrl": "https://girnahealthcare.net/care-1.svg",
+        "imagePath": "assets/promotions/personal-care-collection-73e709249e6e.svg"
+      },
+      {
+        "title": "Home Care",
+        "description": "Care for your living space",
+        "alt": "Home care illustration",
+        "imageUrl": "https://girnahealthcare.net/care-2.svg",
+        "imagePath": "assets/promotions/home-care-collection-362c8c0af296.svg"
+      }
+    ]
+  },
+  "headings": {
+    "live": [
+      "Shop by Category",
+      "Everyday Care",
+      "✦ Everyday Value",
+      "Featured Collections",
+      "Featured Products",
+      "Just For You"
+    ],
+    "saved": [
+      "Shop by Category",
+      "Everyday Care",
+      "✦ Everyday Value",
+      "Featured Collections",
+      "Featured Products",
+      "Just For You"
+    ],
+    "archived": [
+      "Shop by Category",
+      "Everyday Care",
+      "✦ Everyday Value",
+      "Featured Products",
+      "Just For You"
+    ]
+  },
+  "historicalCatalogCards": {
+    "saved": {
+      "groups": [
+        {
+          "name": "Personal Care",
+          "cards": [
+            {
+              "id": 3,
+              "name": "GIRNA KARPOORA SHUDDHI",
+              "price": "₹126",
+              "mrp": "₹140",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/8ea502f1accc4652b22598e5e72ecf70.jpg"
+            },
+            {
+              "id": 5,
+              "name": "GIRNA TRIFALA PRAKRUTI",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/01a61a5b9ed74fbca32360b9f3bff664.jpg"
+            },
+            {
+              "id": 53,
+              "name": "VD COFFEE FACE WASH",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/84ab79f1bfdd4ca89c433aa0e9efd356.jpg"
+            },
+            {
+              "id": 60,
+              "name": "BODY LOTION",
+              "price": "₹360",
+              "mrp": "₹399",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/f712b6019aa94fd2ba1c530d829360e0.jpg"
+            },
+            {
+              "id": 63,
+              "name": "VD OK GLOW",
+              "price": "₹315",
+              "mrp": "₹350",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/1833a7a3fe7e4ec3a5e975176c71ed9f.jpg"
+            },
+            {
+              "id": 70,
+              "name": "VD CHARCOAL SOAP",
+              "price": "₹135",
+              "mrp": "₹150",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/e515a2a1e6844c1484a046900e2cd2d6.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Home Care",
+          "cards": [
+            {
+              "id": 10,
+              "name": "GIRNA DISH WASH",
+              "price": "₹134",
+              "mrp": "₹149",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/dabf10dffb464c6ea0926511090b65d2.jpg"
+            },
+            {
+              "id": 109,
+              "name": "GIRNA PINK FLOOR CLEANER",
+              "price": "₹125",
+              "mrp": "₹139",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/6223aeab14e84371bfe3423116324642.jpg"
+            },
+            {
+              "id": 110,
+              "name": "GIRNA TOILET CLEANER",
+              "price": "₹107",
+              "mrp": "₹119",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/27f211efd40042dba112b92332c39427.jpg"
+            },
+            {
+              "id": 8,
+              "name": "GIRNA GLASS CLEANER",
+              "price": "₹116",
+              "mrp": "₹129",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/5857b983c74f4d9e993d63a154247b0b.jpg"
+            },
+            {
+              "id": 9,
+              "name": "GIRNA BATHROOM CLEANER",
+              "price": "₹116",
+              "mrp": "₹129",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/5f4a858fd3654858838551bb8da9cc57.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Food & Beverages",
+          "cards": [
+            {
+              "id": 75,
+              "name": "VD GREEN TEA",
+              "price": "₹450",
+              "mrp": "₹500",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/293c0b62fbfa494589710591b9e24272.jpg"
+            },
+            {
+              "id": 104,
+              "name": "GIRNA MULTI HONEY(100GM)",
+              "price": "₹63",
+              "mrp": "₹70",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/ff912588807e47249ecae1b8fa111777.jpg"
+            },
+            {
+              "id": 105,
+              "name": "GIRNA MULTI HONEY(500GM)",
+              "price": "₹270",
+              "mrp": "₹300",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/5bb2ab439f324c9eb03ef7130c6ff7cc.jpg"
+            },
+            {
+              "id": 106,
+              "name": "GIRNA MULTI(1KG)",
+              "price": "₹495",
+              "mrp": "₹550",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/115eb9c81d07491dbacc0c5bdf08d50b.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Healthcare",
+          "cards": [
+            {
+              "id": 13,
+              "name": "ACI",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/70c6e277a2104f7e8b19c85da0591235.jpg"
+            },
+            {
+              "id": 23,
+              "name": "WOMAN CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg"
+            },
+            {
+              "id": 11,
+              "name": "POWER TONIC",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/8ea240e2171043b295e2c4d28b56a7ca.jpg"
+            },
+            {
+              "id": 14,
+              "name": "GIRNA SKIN CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/3c5ef3f892e34f539c294c2479494413.jpg"
+            },
+            {
+              "id": 15,
+              "name": "ASTMA CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/b3b18987623e4eaaa231b1b51b1741c4.jpg"
+            },
+            {
+              "id": 16,
+              "name": "HEART CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/acd3ae293ae947a5b699f4f1a929f36b.jpg"
+            }
+          ]
+        },
+        {
+          "name": "AAYURVEDA",
+          "cards": [
+            {
+              "id": 12,
+              "name": "KEY STONE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/37fa3b6c1d2f488bbed3ac63119f6aba.jpg"
+            },
+            {
+              "id": 18,
+              "name": "THYRO CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/a6e6f75695f74cf8ab699bb42b186dff.jpg"
+            }
+          ]
+        }
+      ],
+      "shopByCategory": [
+        "Personal Care",
+        "Home Care",
+        "Food & Beverages",
+        "Healthcare",
+        "AAYURVEDA"
+      ],
+      "homepageSections": [
+        {
+          "name": "Everyday Care",
+          "cards": [
+            {
+              "id": 3,
+              "name": "GIRNA KARPOORA SHUDDHI",
+              "price": "₹126",
+              "mrp": "₹140",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/8ea502f1accc4652b22598e5e72ecf70.jpg"
+            },
+            {
+              "id": 5,
+              "name": "GIRNA TRIFALA PRAKRUTI",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/01a61a5b9ed74fbca32360b9f3bff664.jpg"
+            },
+            {
+              "id": 10,
+              "name": "GIRNA DISH WASH",
+              "price": "₹134",
+              "mrp": "₹149",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/dabf10dffb464c6ea0926511090b65d2.jpg"
+            },
+            {
+              "id": 13,
+              "name": "ACI",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/70c6e277a2104f7e8b19c85da0591235.jpg"
+            },
+            {
+              "id": 23,
+              "name": "WOMAN CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg"
+            },
+            {
+              "id": 53,
+              "name": "VD COFFEE FACE WASH",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/84ab79f1bfdd4ca89c433aa0e9efd356.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Featured Products",
+          "cards": [
+            {
+              "id": 23,
+              "name": "WOMAN CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg"
+            },
+            {
+              "id": 13,
+              "name": "ACI",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/70c6e277a2104f7e8b19c85da0591235.jpg"
+            },
+            {
+              "id": 3,
+              "name": "GIRNA KARPOORA SHUDDHI",
+              "price": "₹126",
+              "mrp": "₹140",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/8ea502f1accc4652b22598e5e72ecf70.jpg"
+            },
+            {
+              "id": 5,
+              "name": "GIRNA TRIFALA PRAKRUTI",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/01a61a5b9ed74fbca32360b9f3bff664.jpg"
+            },
+            {
+              "id": 110,
+              "name": "GIRNA TOILET CLEANER",
+              "price": "₹107",
+              "mrp": "₹119",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/27f211efd40042dba112b92332c39427.jpg"
+            },
+            {
+              "id": 10,
+              "name": "GIRNA DISH WASH",
+              "price": "₹134",
+              "mrp": "₹149",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/dabf10dffb464c6ea0926511090b65d2.jpg"
+            },
+            {
+              "id": 109,
+              "name": "GIRNA PINK FLOOR CLEANER",
+              "price": "₹125",
+              "mrp": "₹139",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/6223aeab14e84371bfe3423116324642.jpg"
+            },
+            {
+              "id": 108,
+              "name": "GIRNA KESHWEDA SHAMPOO",
+              "price": "₹314",
+              "mrp": "₹349",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/b27a931994bb45c6934092b08d5279ea.jpg"
+            },
+            {
+              "id": 53,
+              "name": "VD COFFEE FACE WASH",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/84ab79f1bfdd4ca89c433aa0e9efd356.jpg"
+            },
+            {
+              "id": 70,
+              "name": "VD CHARCOAL SOAP",
+              "price": "₹135",
+              "mrp": "₹150",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/e515a2a1e6844c1484a046900e2cd2d6.jpg"
+            },
+            {
+              "id": 75,
+              "name": "VD GREEN TEA",
+              "price": "₹450",
+              "mrp": "₹500",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/293c0b62fbfa494589710591b9e24272.jpg"
+            },
+            {
+              "id": 60,
+              "name": "BODY LOTION",
+              "price": "₹360",
+              "mrp": "₹399",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/f712b6019aa94fd2ba1c530d829360e0.jpg"
+            },
+            {
+              "id": 63,
+              "name": "VD OK GLOW",
+              "price": "₹315",
+              "mrp": "₹350",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/1833a7a3fe7e4ec3a5e975176c71ed9f.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Just For You",
+          "cards": [
+            {
+              "id": 60,
+              "name": "BODY LOTION",
+              "price": "₹360",
+              "mrp": "₹399",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/f712b6019aa94fd2ba1c530d829360e0.jpg"
+            },
+            {
+              "id": 63,
+              "name": "VD OK GLOW",
+              "price": "₹315",
+              "mrp": "₹350",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/1833a7a3fe7e4ec3a5e975176c71ed9f.jpg"
+            },
+            {
+              "id": 70,
+              "name": "VD CHARCOAL SOAP",
+              "price": "₹135",
+              "mrp": "₹150",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/e515a2a1e6844c1484a046900e2cd2d6.jpg"
+            },
+            {
+              "id": 75,
+              "name": "VD GREEN TEA",
+              "price": "₹450",
+              "mrp": "₹500",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/293c0b62fbfa494589710591b9e24272.jpg"
+            },
+            {
+              "id": 108,
+              "name": "GIRNA KESHWEDA SHAMPOO",
+              "price": "₹314",
+              "mrp": "₹349",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/b27a931994bb45c6934092b08d5279ea.jpg"
+            },
+            {
+              "id": 109,
+              "name": "GIRNA PINK FLOOR CLEANER",
+              "price": "₹125",
+              "mrp": "₹139",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "./Girna Healthcare Pvt Ltd — Wellness & Everyday Care_files/6223aeab14e84371bfe3423116324642.jpg"
+            }
+          ]
+        }
+      ],
+      "uniqueCategoryCardIds": [
+        3,
+        5,
+        53,
+        60,
+        63,
+        70,
+        10,
+        109,
+        110,
+        8,
+        9,
+        75,
+        104,
+        105,
+        106,
+        13,
+        23,
+        11,
+        14,
+        15,
+        16,
+        12,
+        18
+      ],
+      "idsAbsentFromLive": [],
+      "priceDifferences": []
+    },
+    "archived": {
+      "groups": [
+        {
+          "name": "Personal Care",
+          "cards": [
+            {
+              "id": 3,
+              "name": "GIRNA KARPOORA SHUDDHI",
+              "price": "₹126",
+              "mrp": "₹140",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/8ea502f1accc4652b22598e5e72ecf70.jpg"
+            },
+            {
+              "id": 5,
+              "name": "GIRNA TRIFALA PRAKRUTI",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/01a61a5b9ed74fbca32360b9f3bff664.jpg"
+            },
+            {
+              "id": 53,
+              "name": "VD COFFEE FACE WASH",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/84ab79f1bfdd4ca89c433aa0e9efd356.jpg"
+            },
+            {
+              "id": 60,
+              "name": "BODY LOTION",
+              "price": "₹360",
+              "mrp": "₹399",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/f712b6019aa94fd2ba1c530d829360e0.jpg"
+            },
+            {
+              "id": 63,
+              "name": "VD OK GLOW",
+              "price": "₹315",
+              "mrp": "₹350",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/1833a7a3fe7e4ec3a5e975176c71ed9f.jpg"
+            },
+            {
+              "id": 70,
+              "name": "VD CHARCOAL SOAP",
+              "price": "₹135",
+              "mrp": "₹150",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/e515a2a1e6844c1484a046900e2cd2d6.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Home Care",
+          "cards": [
+            {
+              "id": 10,
+              "name": "GIRNA DISH WASH",
+              "price": "₹134",
+              "mrp": "₹149",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/dabf10dffb464c6ea0926511090b65d2.jpg"
+            },
+            {
+              "id": 109,
+              "name": "GIRNA PINK FLOOR CLEANER",
+              "price": "₹125",
+              "mrp": "₹139",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/6223aeab14e84371bfe3423116324642.jpg"
+            },
+            {
+              "id": 110,
+              "name": "GIRNA TOILET CLEANER",
+              "price": "₹107",
+              "mrp": "₹119",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/27f211efd40042dba112b92332c39427.jpg"
+            },
+            {
+              "id": 8,
+              "name": "GIRNA GLASS CLEANER",
+              "price": "₹116",
+              "mrp": "₹129",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/5857b983c74f4d9e993d63a154247b0b.jpg"
+            },
+            {
+              "id": 9,
+              "name": "GIRNA BATHROOM CLEANER",
+              "price": "₹116",
+              "mrp": "₹129",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/5f4a858fd3654858838551bb8da9cc57.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Food & Beverages",
+          "cards": [
+            {
+              "id": 75,
+              "name": "VD GREEN TEA",
+              "price": "₹450",
+              "mrp": "₹500",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/293c0b62fbfa494589710591b9e24272.jpg"
+            },
+            {
+              "id": 104,
+              "name": "GIRNA MULTI HONEY(100GM)",
+              "price": "₹63",
+              "mrp": "₹70",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/ff912588807e47249ecae1b8fa111777.jpg"
+            },
+            {
+              "id": 105,
+              "name": "GIRNA MULTI HONEY(500GM)",
+              "price": "₹270",
+              "mrp": "₹300",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/5bb2ab439f324c9eb03ef7130c6ff7cc.jpg"
+            },
+            {
+              "id": 106,
+              "name": "GIRNA MULTI(1KG)",
+              "price": "₹495",
+              "mrp": "₹550",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/115eb9c81d07491dbacc0c5bdf08d50b.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Healthcare",
+          "cards": [
+            {
+              "id": 13,
+              "name": "ACI",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/70c6e277a2104f7e8b19c85da0591235.jpg"
+            },
+            {
+              "id": 23,
+              "name": "WOMAN CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg"
+            },
+            {
+              "id": 11,
+              "name": "POWER TONIC",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/8ea240e2171043b295e2c4d28b56a7ca.jpg"
+            },
+            {
+              "id": 14,
+              "name": "GIRNA SKIN CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/3c5ef3f892e34f539c294c2479494413.jpg"
+            },
+            {
+              "id": 15,
+              "name": "ASTMA CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/b3b18987623e4eaaa231b1b51b1741c4.jpg"
+            },
+            {
+              "id": 16,
+              "name": "HEART CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/acd3ae293ae947a5b699f4f1a929f36b.jpg"
+            }
+          ]
+        },
+        {
+          "name": "AAYURVEDA",
+          "cards": [
+            {
+              "id": 12,
+              "name": "KEY STONE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/37fa3b6c1d2f488bbed3ac63119f6aba.jpg"
+            },
+            {
+              "id": 18,
+              "name": "THYRO CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/a6e6f75695f74cf8ab699bb42b186dff.jpg"
+            }
+          ]
+        }
+      ],
+      "shopByCategory": [
+        "Personal Care",
+        "Home Care",
+        "Food & Beverages",
+        "Healthcare",
+        "AAYURVEDA"
+      ],
+      "homepageSections": [
+        {
+          "name": "Everyday Care",
+          "cards": [
+            {
+              "id": 3,
+              "name": "GIRNA KARPOORA SHUDDHI",
+              "price": "₹126",
+              "mrp": "₹140",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/8ea502f1accc4652b22598e5e72ecf70.jpg"
+            },
+            {
+              "id": 5,
+              "name": "GIRNA TRIFALA PRAKRUTI",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/01a61a5b9ed74fbca32360b9f3bff664.jpg"
+            },
+            {
+              "id": 10,
+              "name": "GIRNA DISH WASH",
+              "price": "₹134",
+              "mrp": "₹149",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/dabf10dffb464c6ea0926511090b65d2.jpg"
+            },
+            {
+              "id": 13,
+              "name": "ACI",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/70c6e277a2104f7e8b19c85da0591235.jpg"
+            },
+            {
+              "id": 23,
+              "name": "WOMAN CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg"
+            },
+            {
+              "id": 53,
+              "name": "VD COFFEE FACE WASH",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/84ab79f1bfdd4ca89c433aa0e9efd356.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Featured Products",
+          "cards": [
+            {
+              "id": 23,
+              "name": "WOMAN CARE",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/bd5d39dd2edd483f86cdb2ad8ec83aa0.jpg"
+            },
+            {
+              "id": 13,
+              "name": "ACI",
+              "price": "₹1,200",
+              "mrp": "₹1,999",
+              "discount": "40% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/70c6e277a2104f7e8b19c85da0591235.jpg"
+            },
+            {
+              "id": 3,
+              "name": "GIRNA KARPOORA SHUDDHI",
+              "price": "₹126",
+              "mrp": "₹140",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/8ea502f1accc4652b22598e5e72ecf70.jpg"
+            },
+            {
+              "id": 5,
+              "name": "GIRNA TRIFALA PRAKRUTI",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/01a61a5b9ed74fbca32360b9f3bff664.jpg"
+            },
+            {
+              "id": 110,
+              "name": "GIRNA TOILET CLEANER",
+              "price": "₹107",
+              "mrp": "₹119",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/27f211efd40042dba112b92332c39427.jpg"
+            },
+            {
+              "id": 10,
+              "name": "GIRNA DISH WASH",
+              "price": "₹134",
+              "mrp": "₹149",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/dabf10dffb464c6ea0926511090b65d2.jpg"
+            },
+            {
+              "id": 109,
+              "name": "GIRNA PINK FLOOR CLEANER",
+              "price": "₹125",
+              "mrp": "₹139",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/6223aeab14e84371bfe3423116324642.jpg"
+            },
+            {
+              "id": 108,
+              "name": "GIRNA KESHWEDA SHAMPOO",
+              "price": "₹314",
+              "mrp": "₹349",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/b27a931994bb45c6934092b08d5279ea.jpg"
+            },
+            {
+              "id": 53,
+              "name": "VD COFFEE FACE WASH",
+              "price": "₹162",
+              "mrp": "₹180",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/84ab79f1bfdd4ca89c433aa0e9efd356.jpg"
+            },
+            {
+              "id": 70,
+              "name": "VD CHARCOAL SOAP",
+              "price": "₹135",
+              "mrp": "₹150",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/e515a2a1e6844c1484a046900e2cd2d6.jpg"
+            },
+            {
+              "id": 75,
+              "name": "VD GREEN TEA",
+              "price": "₹450",
+              "mrp": "₹500",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/293c0b62fbfa494589710591b9e24272.jpg"
+            },
+            {
+              "id": 60,
+              "name": "BODY LOTION",
+              "price": "₹360",
+              "mrp": "₹399",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/f712b6019aa94fd2ba1c530d829360e0.jpg"
+            },
+            {
+              "id": 63,
+              "name": "VD OK GLOW",
+              "price": "₹315",
+              "mrp": "₹350",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/1833a7a3fe7e4ec3a5e975176c71ed9f.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Just For You",
+          "cards": [
+            {
+              "id": 60,
+              "name": "BODY LOTION",
+              "price": "₹360",
+              "mrp": "₹399",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/f712b6019aa94fd2ba1c530d829360e0.jpg"
+            },
+            {
+              "id": 63,
+              "name": "VD OK GLOW",
+              "price": "₹315",
+              "mrp": "₹350",
+              "discount": "10% OFF",
+              "stock": "Out of stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/1833a7a3fe7e4ec3a5e975176c71ed9f.jpg"
+            },
+            {
+              "id": 70,
+              "name": "VD CHARCOAL SOAP",
+              "price": "₹135",
+              "mrp": "₹150",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/e515a2a1e6844c1484a046900e2cd2d6.jpg"
+            },
+            {
+              "id": 75,
+              "name": "VD GREEN TEA",
+              "price": "₹450",
+              "mrp": "₹500",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/293c0b62fbfa494589710591b9e24272.jpg"
+            },
+            {
+              "id": 108,
+              "name": "GIRNA KESHWEDA SHAMPOO",
+              "price": "₹314",
+              "mrp": "₹349",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/b27a931994bb45c6934092b08d5279ea.jpg"
+            },
+            {
+              "id": 109,
+              "name": "GIRNA PINK FLOOR CLEANER",
+              "price": "₹125",
+              "mrp": "₹139",
+              "discount": "10% OFF",
+              "stock": "In stock",
+              "ratingText": "★ 0 · 0 reviews",
+              "imageRef": "https://ecommadmin.girnahealthcare.net/uploads/products/6223aeab14e84371bfe3423116324642.jpg"
+            }
+          ]
+        }
+      ],
+      "uniqueCategoryCardIds": [
+        3,
+        5,
+        53,
+        60,
+        63,
+        70,
+        10,
+        109,
+        110,
+        8,
+        9,
+        75,
+        104,
+        105,
+        106,
+        13,
+        23,
+        11,
+        14,
+        15,
+        16,
+        12,
+        18
+      ],
+      "idsAbsentFromLive": [],
+      "priceDifferences": []
+    }
+  }
+}
